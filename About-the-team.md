@@ -1,11 +1,21 @@
 # Our Developers
 
-### Jacob Blazusiak
+##### Jacob Blazusiak
 
-### Ken Li 
+Why is his name so hard to spell? It turns out the reason is to discourage identity theft through obfuscation. Jacob is a mastermind developer and de
 
-### Kevin de Haan
+##### Ken Li 
 
-### Noah Kryzanowski
+Ken Li built his first computer at the age of 3. By grade school he already had two successful IPO's. Ken's expertise in Java is what holds our systems together.
 
-### Owen McLeod
+##### Kevin de Haan
+
+Our expert for web-based delivery systems. Kevin once rescued a kitten from a tree and then proceeded to teach that kitten to write sustainable JavaScript. Also an master juggler.
+
+##### Noah Kryzanowski
+
+Noah is a sharp shooter with an eye for details. His front-end expertise takes us to the for-front of disruptive software solutions. He also like to row boats in his spare time.
+
+##### Owen McLeod
+
+Owen is an expert in space law, graph theory and alchemy. His different coding methodology from his swimming desk is unique world-wide.
