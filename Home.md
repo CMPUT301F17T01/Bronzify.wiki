@@ -1,3 +1,3 @@
 Welcome to the Bronzify wiki!
 
-Ken Li - KRLI
+Ken Li - (krli)
