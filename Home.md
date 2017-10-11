@@ -1,3 +1,9 @@
-Welcome to the Bronzify wiki!
+# CMPUT 301, Fall 2017, Team One Wiki
 
-Ken Li
+## About the Team
+
+### * Jacob Blazusiak:
+### * Ken Li:
+### * Kevin de Haan:
+### * Noah Kryzanowski:
+### * Owen McLeod:
