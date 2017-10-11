@@ -2,7 +2,7 @@
 
 ##### Jacob Blazusiak
 
-Why is his name so hard to spell? It turns out the reason is to discourage identity theft through obfuscation. Jacob is a mastermind developer and de
+Why is his name so hard to spell? It turns out the reason is to discourage identity theft through obfuscation. Jacob is a mastermind developer and delicadecent 
 
 ##### Ken Li 
 
