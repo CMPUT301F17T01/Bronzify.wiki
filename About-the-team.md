@@ -10,7 +10,7 @@ Ken Li built his first computer at the age of 3. By grade school he already had 
 
 ### Kevin de Haan
 
-Our expert for web-based delivery systems. Kevin once rescued a kitten from a tree and then proceeded to teach that kitten to write sustainable JavaScript. Also an master juggler.
+Our expert for web-based delivery systems. Kevin once rescued a kitten from a tree and then proceeded to teach that kitten to write sustainable JavaScript. Also an master knife juggler.
 
 ### Noah Kryzanowski
 
