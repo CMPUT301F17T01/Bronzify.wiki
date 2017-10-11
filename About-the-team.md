@@ -1,11 +1,11 @@
 # Our Developers
 
-## Ken Li 
-
 ## Jacob Blazusiak
 
-## Noah Kryzanowski
+## Ken Li 
 
 ## Kevin de Haan
+
+## Noah Kryzanowski
 
 ## Owen McLeod
