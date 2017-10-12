@@ -12,13 +12,16 @@
 |[ViewHabitEvent](#viewhabitevent)|UC 02.02.01| US 02.04.01|
 |[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.05.01|
 |[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
-|[HabitHistory](#habithistory)|||
-|[FilteringHabitHistory](#filteringhabithistory)|||
-|[FilteringHabitHistoryComment](#filterhistorycomment)|||
-|[AttachMap](#attachmap)|||
-|[MapView](#mapview)|||
-|[MapViewFilter](#mapviewfilter)|||
-|[OfflineUpdate](#offlineupdate)|||
+|[HabitHistory](#habithistory)| UC 03.01.01| US 04.01.01|
+|[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 |
+|[FilteringHabitHistoryComment](#filterhistorycomment)| UC 03.02.02| US 04.03.01 |
+|[FollowNewUserRequest](#follownewuserrequest)| UC 04.01.01| US 05.01.01|
+|[AcceptNewUserRequest](#acceptnewuserrequest)| UC 04.02.01| US 05.02.01|
+|[ViewFriendsHabits](#viewfriendshabits)| UC 04.03.01| US 05.03.01|
+|[AttachMap](#attachmap)| UC 05.01.01| US 06.01.01 and US 06.04.01|
+|[MapView](#mapview)| UC 05.02.01| US 06.02.01|
+|[MapViewFilter](#mapviewfilter)|UC 05.02.02| US 06.03.01|
+|[OfflineUpdate](#offlineupdate)|UC 06.01.01| US 07.01.01|
 
 # AddNewHabitType
 
@@ -273,6 +276,23 @@
 | Notes | This is simply the request being sent |
 | Open Issues | |
 
+# ViewFriendsHabits
+
+| Use Case Name | ViewFriendsHabits |
+| --- | --- |
+| Participating Actors | User, RequestFromUser |
+| Goal | User can view friends following feed |
+| Trigger | The User selects button |
+| Preconditions | The User is not already following the FollowedUser |
+| Postconditions | On success, the FollowedUser will now have a request from User  |
+| Basic Flow | <ol><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
+| Exceptions |If there is no matching user |
+| Qualities | |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes |  |
+| Open Issues | |
 
 # AttachMap
 
@@ -283,7 +303,7 @@
 | Trigger |  User chooses map  |
 | Preconditions | Habit Event must exist, Valid Location Services |
 | Postconditions |  |
-| Basic Flow | <ol><li>User selects habit event</li><li>System displays habit event details</li><li>User clicks on map tab</li><li>System displays a blank map with current location, prompts user to log location</li><li>User selects log the location</li><li>System adds current location to current habit event</li></ol> |
+| Basic Flow | <ol><li>User selects Feed tab under Friends view</li><li>System displays all recent habit events of Friends currently following</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints |  |
