@@ -10,5 +10,24 @@ Team assembled and met one another.
 * **Release Planning**: Plan the major use cases and user stories that need to be done for Project Part 4
 * **Glossary and Information Sources**: Define any special terminology in the application domain
 #### Project Part 3: Monday, Oct. 23 
+* 
 #### Project Part 4: Thursday, Nov. 23
+* **Minimal Viable Product** produced satisfying the major use cases and user stories determined as necessary in Project Part 2.
+* **Addressing Feedback**
+* **Code Base of Prototype**
+* **Code Documentation**
+* **Test Cases**
+* **Object-Oriented Design**
+* **Release Planning**
+* **Reuse Statement**
 #### Project Part 5: Monday, Dec. 4
+* **Addressing feedback**
+* **Code Base of Prototype**
+* **Code Documentation**
+* **Test Cases**
+* **Requirements Specification**
+* **Object-Oriented Design**
+* **Planning**
+* **Reuse Statement**
+* **Demo Presentation**
+* **Video Demo**
