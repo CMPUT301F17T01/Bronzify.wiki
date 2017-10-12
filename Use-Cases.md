@@ -1,9 +1,9 @@
 # Use Cases
 
-[Use case 1](#case1)
-[Use case 2](#case2)
+-[Use Case Template](#Template)
+-[2. AddAction](#AddAction)
 
-# case1
+# Template
 
 | Use Case name |  |
 | --- | --- |
@@ -21,7 +21,7 @@
 | Notes | |
 | Open Issues | |
 
-# case2
+# AddAction
 
 | Use Case name |  |
 | --- | --- |
