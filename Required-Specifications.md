@@ -1,4 +1,5 @@
 # Use Cases
+##### _Note: Not final_
 
 * [1. AddNewHabitType](#addnewhabittype)
 * [2. ViewHabit](#viewhabit)
@@ -6,6 +7,9 @@
 * [4. DeleteHabit](#deletehabit)
 * [5. ViewPriorityHabits](#viewpriorityhabits)
 * [6. AddNewHabitEvent](#addnewhabitevent)
+* [7. ViewHabitEvent](#viewhabitevent)
+* [8. EditHabitEvent](#edithabitevent)
+* [9. DeleteHabitEvent](#deletehabitevent)
 * [#. OfflineUpdate](#offlineupdate)
 
 # AddNewHabitType
@@ -116,6 +120,10 @@
 | Excludes | Adding habit event to habit history |
 | Notes | Satisfies US 02.01.01, US 02.02.01, US 02.03.01, and US 06.01.01 |
 | Open Issues | |
+
+# ViewHabitEvent
+# EditHabitEvent
+# DeleteHabitEvent
 
 
 # OfflineUpdate
