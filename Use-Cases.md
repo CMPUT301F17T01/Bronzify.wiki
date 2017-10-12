@@ -1,18 +1,19 @@
 # Use Cases
 
-- [Use Case Template](#Template)
-- [2. AddAction](#addaction)
+- [1. AddNewAction](#addnewaction)
 
-# Template
+# AddNewAction
 
-| Use Case name |  |
+| Use Case Name | AddNewAction |
 | --- | --- |
-| Participating Actors | |
-| Goal | |
-| Trigger | |
-| Preconditions | |
+| Participating Actors | User |
+| Goal | Create a new habit type |
+| Trigger | User selects 'Create New Habit' |
+| Preconditions | User is logged in |
 | Postconditions | |
-| Basic Flow | |
+| Basic Flow | - one
+- two
+- three |
 | Exceptions | |
 | Qualities | |
 | Constraints | |
@@ -21,7 +22,6 @@
 | Notes | |
 | Open Issues | |
 
-# Case Name
 
 | Use Case name |  |
 | --- | --- |
