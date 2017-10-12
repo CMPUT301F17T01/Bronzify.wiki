@@ -1,6 +1,6 @@
 # Deadlines
-#### Project Part 0: Friday, Sept. 29 
-Team assembled and met one another.
+#### Project Part 0: Friday, Sept. 29 (Done)
+* Team assembled and met one another
 #### Project Part 1: Friday, Oct. 6 
 * Git repository created 
 * /docs started
