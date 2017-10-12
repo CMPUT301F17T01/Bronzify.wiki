@@ -237,6 +237,49 @@
 | Notes | Satisfies US 04.03.01 |
 | Open Issues |  |
 
+# FollowNewUserRequest
+
+| Use Case Name | FollowUserRequest |
+| --- | --- |
+| Participating Actors | User, FollowedUser |
+| Goal | User follows another user based on their userID |
+| Trigger | The User chooses the button |
+| Preconditions | The User is not already following the FollowedUser |
+| Postconditions | On success, the FollowedUser will now have a request from User  |
+| Basic Flow |  <ol><li>System prompts the User to enter in a ID of the user they would like to follow</li>
+<li>The User enters a text input for the unique ID</li>
+<li>The System will search for the user to ensure that the ID is of a valid user</li> 
+<li>The System will send a request from the User</li></ol> |
+| Exceptions |If there is no matching user |
+| Qualities | |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes | This is simply the request being sent. Satisfies 05.01.01 |
+| Open Issues | |
+
+# AcceptNewUserRequest
+
+| Use Case Name | AcceptNewUserRequest |
+| --- | --- |
+| Participating Actors | User, RequestFromUser |
+| Goal | User accepts another user based on their userID |
+| Trigger | The User chooses the button |
+| Preconditions | The User is not already following the FollowedUser |
+| Postconditions | On success, the FollowedUser will now have a request from User  |
+| Basic Flow | <ol><li>System prompts the User to enter in a ID of the user they would like to follow</li>
+<li>The User enters a text input for the unique ID</li>
+<li>The System will search for the user to ensure that the ID is of a valid user</li> 
+<li>The System will send a request from the User</li></ol> |
+| Exceptions |If there is no matching user |
+| Qualities | |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes | This is simply the request being sent |
+| Open Issues | |
+
+
 # AttachMap
 
 | Use Case name | AttachMap |
