@@ -5,16 +5,19 @@
 |---|---|----|
 |[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and US 01.06.01|
 |[ViewHabit](#viewhabit)|UC 01.02.01|US 01.03.01 and US 01.08.01|
-|[EditHabit](#edithabit)|UC 01.03.01|US 01.02.01, US 01.04.01, and US 01.06.01|
-|[DeleteHabit](#deletehabit)|UC 01.04.01|US 01.05.01|
-|[ViewPriorityHabits](#viewpriorityhabits)|UC 01.06.01|US 01.07.01|
-|[AddNewHabitEvent](#addnewhabitevent)|||
-|[ViewHabitEvent](#viewhabitevent)|||
-|[EditHabitEvent](#edithabitevent)|||
-|[DeleteHabitEvent](#deletehabitevent)|||
+|[EditHabit](#edithabit)|UC 01.02.02|US 01.04.01 and US 01.06.01|
+|[DeleteHabit](#deletehabit)|UC 01.02.03|US 01.05.01|
+|[ViewPriorityHabits](#viewpriorityhabits)|UC 01.03.01|US 01.07.01|
+|[AddNewHabitEvent](#addnewhabitevent)|UC 02.01.01|US 02.01.01, US 02.02.01, and US 02.03.01|
+|[ViewHabitEvent](#viewhabitevent)|UC 02.02.01| US 02.04.01|
+|[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.05.01|
+|[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
 |[HabitHistory](#habithistory)|||
 |[FilteringHabitHistory](#filteringhabithistory)|||
 |[FilteringHabitHistoryComment](#filterhistorycomment)|||
+|[AttachMap](#attachmap)|||
+|[MapView](#mapview)|||
+|[MapViewFilter](#mapviewfilter)|||
 |[OfflineUpdate](#offlineupdate)|||
 
 # AddNewHabitType
@@ -123,7 +126,7 @@
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul>|
 | Includes | |
 | Excludes | Adding habit event to habit history |
-| Notes | Satisfies US 02.01.01, US 02.02.01, US 02.03.01, and US 06.01.01 |
+| Notes | Satisfies US 02.01.01, US 02.02.01, and US 02.03.01|
 | Open Issues | |
 
 # ViewHabitEvent
