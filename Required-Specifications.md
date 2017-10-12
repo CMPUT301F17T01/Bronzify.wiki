@@ -35,7 +35,7 @@
 | Basic Flow | <ol><li>New Habit button is selected</li><li>New Habit activity is displayed</li><li>User enters desired values</li><li>User confirms selections</li><li>New habit type is created</li></ol> |
 | Exceptions | <ul><li>Chosen values must be appropriate</li><li>User can cancel the process</li></ul> |
 | Qualities | System feels responsive and reacts quickly |
-| Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
+| Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li></ul> |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 01.01.01, US 01.02.01 and US 01.06.01 |
@@ -45,15 +45,15 @@
 
 | Use Case Name | ViewHabit |
 | --- | --- |
-| Participating Actors | User |
+| Participating Actors | User, Habit Owner (User could be habit owner) |
 | Goal | View habit information |
 | Trigger | User selects existing habit |
 | Preconditions | Viewing list of habits |
 | Postconditions |  |
 | Basic Flow | <ol><li>Habit is selected</li><li>Habit information is displayed</li></ol> |
 | Exceptions | <ul><li>Habit must exist</li><li>User can exit the view</li></ul> |
-| Qualities | System feels responsive and reacts quickly |
-| Constraints | A stacked bar graph displays a ratio of completed to uncompleted |
+| Qualities | <ul><li>System feels responsive and reacts quickly</li><li>Habits should have a plan for what days of the week it should occur</li><li>A graph displays a ratio of completed to uncompleted</li></ul> |
+| Constraints |  |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 01.03.01 and US 01.08.01 |
@@ -71,8 +71,8 @@
 | Postconditions | Editable values are changed |
 | Basic Flow | <ol><li>Quantity is selected</li><li>New value is entered</li><li>User confirms changes</li><li>Habit values are changed</li></ol> |
 | Exceptions | <ul><li>Chosen values must be appropriate</li><li>User can cancel the process</li></ul> |
-| Qualities | System feels responsive and reacts quickly |
-| Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
+| Qualities | <ul><li>System feels responsive and reacts quickly</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
+| Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>The habit belongs to the user</li></ul> |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 01.02.01, US 01.04.01 and US 01.06.01 |
