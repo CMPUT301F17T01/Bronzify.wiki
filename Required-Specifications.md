@@ -1,17 +1,20 @@
 # Use Cases
 ##### _Note: Not final_
 
-|Use Case|Use Case Number|User Stories|
+|Use Case|Use Case Number|User Stories Satisfies|
 |---|---|----|
 |[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and 01.06.01|
-|[ViewHabit](#viewhabit)|||
-|[EditHabit](#edithabit)|||
-|[DeleteHabit](#deletehabit)|||
-|[ViewPriorityHabits](#viewpriorityhabits)|||
+|[ViewHabit](#viewhabit)|UC 01.02.01|US 01.03.01 and US 01.08.01|
+|[EditHabit](#edithabit)|UC 01.03.01|US 01.02.01, US 01.04.01, and US 01.06.01|
+|[DeleteHabit](#deletehabit)|UC 01.04.01|US 01.05.01|
+|[ViewPriorityHabits](#viewpriorityhabits)|UC 01.06.01|US 01.07.01|
 |[AddNewHabitEvent](#addnewhabitevent)|||
 |[ViewHabitEvent](#viewhabitevent)|||
 |[EditHabitEvent](#edithabitevent)|||
 |[DeleteHabitEvent](#deletehabitevent)|||
+|[HabitHistory](#habithistory)|||
+|[FilteringHabitHistory](#filteringhabithistory)|||
+|[FilteringHabitHistoryComment](#filterhistorycomment)|||
 |[OfflineUpdate](#offlineupdate)|||
 
 # AddNewHabitType
@@ -47,7 +50,7 @@
 | Constraints | A stacked bar graph displays a ratio of completed to uncompleted |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies US 01.03.0 and US 01.08.01 |
+| Notes | Satisfies US 01.03.01 and US 01.08.01 |
 | Open Issues | |
 
 
@@ -177,6 +180,24 @@
 | Notes | Satisfies US 02.06.01 |
 | Open Issues | |
 
+# HabitHistory
+
+| Use Case name | HabitHistory |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Filter habit history |
+| Trigger | User selects filter |
+| Preconditions | <ul><li>User is on habit view</li></ul> |
+| Postconditions | Habit view is filtered and updated |
+| Basic Flow | User selects Habit view tab  |
+| Exceptions | No habits created |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes |  |
+| Excludes |  |
+| Notes | Satisfies US 04.01.01 |
+| Open Issues |  |
+
 # FilteringHabitHistory
 
 | Use Case name | FilterHabitHistory |
@@ -212,25 +233,6 @@
 | Excludes |  |
 | Notes | Satisfies US 04.03.01 |
 | Open Issues |  |
-
-# HabitHistory
-
-| Use Case name | HabitHistory |
-| --- | --- |
-| Participating Actors | User |
-| Goal | Filter habit history |
-| Trigger | User selects filter |
-| Preconditions | <ul><li>User is on habit view</li><li></li></ul> |
-| Postconditions | Habit view is filtered and updated |
-| Basic Flow | User selects Habit view tab  |
-| Exceptions | No habits created |
-| Qualities | System feels responsive and reacts quickly |
-| Constraints |  |
-| Includes |  |
-| Excludes |  |
-| Notes | Satisfies US 04.01.01 |
-| Open Issues |  |
-
 
 # OfflineUpdate
 
