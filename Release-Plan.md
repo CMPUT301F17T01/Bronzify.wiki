@@ -21,8 +21,6 @@
 * MapViewFilter
 * OfflineUpdate
 
-* AddMap FOR SOMEDATE (PLEASE REPLACE)
-
 ***
 
 # Deadlines
