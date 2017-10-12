@@ -123,7 +123,7 @@
 | Trigger | When user selects create new habit event  |
 | Preconditions | There must be an existing habit type |
 | Postconditions | New habit event is created |
-| Basic Flow ||
+| Basic Flow | <ol><li>New habit type is created</li><li>Habit event is created based on type recurrence settings</li></ol> |
 | Exceptions | <ul><li>3. User provides a comment longer than 20 characters</li><li>4.i.b. and 4.i.c. User provide image larger than 65,536 bytes</li></ul> |
 | Qualities | |
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul>|
@@ -245,7 +245,7 @@
 | --- | --- |
 | Participating Actors | User, FollowedUser |
 | Goal | User follows another user based on their userID |
-| Trigger | The User chooses the button |
+| Trigger | The User chooses the 'add friend' button |
 | Preconditions | The User is not already following the FollowedUser |
 | Postconditions | On success, the FollowedUser will now have a request from User  |
 | Basic Flow |<ol><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
@@ -263,11 +263,11 @@
 | --- | --- |
 | Participating Actors | User, RequestFromUser |
 | Goal | User accepts another user based on their userID |
-| Trigger | The User chooses the button |
+| Trigger | The User accepts the friend request |
 | Preconditions | The User is not already following the FollowedUser |
 | Postconditions | On success, the FollowedUser will now have a request from User  |
 | Basic Flow | <ol><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
-| Exceptions |If there is no matching user |
+| Exceptions |If there is no matching user, if the user declines |
 | Qualities | |
 | Constraints | |
 | Includes | |
