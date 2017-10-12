@@ -17,7 +17,7 @@
 | Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies US 01.01.01 and US 01.06.01 and US 01.02.01 |
+| Notes | Satisfies US 01.01.01, US 01.06.01 and US 01.02.01 |
 | Open Issues | |
 
 # ViewHabit
@@ -35,7 +35,7 @@
 | Constraints | A stacked bar graph displays a ratio of completed to uncompleted |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies 01.03.0 and 01.08.01 |
+| Notes | Satisfies US 01.03.0 and US 01.08.01 |
 | Open Issues | |
 
 
@@ -54,7 +54,7 @@
 | Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies US 01.04.01 and US 01.06.01 and US 01.02.01 |
+| Notes | Satisfies US 01.04.01, US 01.06.01 and US 01.02.01 |
 | Open Issues | |
 
 # DeleteHabit
