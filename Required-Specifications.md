@@ -124,7 +124,7 @@
 | Preconditions | There must be an existing habit type and habit event |
 | Postconditions | Habit event is logged in habit history |
 | Basic Flow | <ol><li>Habit event occurs</li><li>User is prompted to log the habit event</li><li>User selects whether they completed the event</li><li>Habit is logged with state user chose</li></ol> |
-| Exceptions | <ul><li> User provides a comment longer than 20 characters</li><li> User provide image larger than 65,536 bytes</li></ul> |
+| Exceptions | |
 | Qualities | If user does not respond to prompt, considered incomplete |
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul>|
 | Includes | |
@@ -139,9 +139,9 @@
 | Participating Actors | User |
 | Goal | View the habit event’s comment, image, and map |
 | Trigger | User selects a habit event |
-| Preconditions | Habit event must exist |
+| Preconditions | Viewing habit events of a habit type or the priority view|
 | Postconditions | Habit event’s details are displayed |
-| Basic Flow | <ol><li>User selects a habit event</li><li>System displays all information</li></ol> |
+| Basic Flow | <ol><li>User selects a habit event</li><li>System displays event information</li></ol> |
 | Exceptions | |
 | Qualities | |
 | Constraints |  |
@@ -157,11 +157,11 @@
 | Participating Actors | User |
 | Goal | Change a habit event’s details |
 | Trigger | User selects the edit option |
-| Preconditions | Habit event must exist |
+| Preconditions | User must be viewing habit event |
 | Postconditions | Habit event’s details are updated |
 | Basic Flow | <ol><li>User selects create new habit event</li><li>System prompt user to enter a comment</li><li>User enters or/and confirms comment</li><li>System prompt user if they want add a image</li><ol><li>User selected yes</li><ol><li>System prompts user to take a picture or select from gallery</li><li>User selects take a new picture</li><ol><li>System opens the camera</li><li>User takes a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol><li>User selects from gallery</li><ol><li>System opens the gallery</li><li>User selects a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol></ol><li>User selected no</li></ol><li>System adds habit event</li></ol>  |
 | Qualities | |
-| Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul> |
+| Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li><li>User owns habit event</li></ul> |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 02.05.01 |
@@ -174,12 +174,12 @@
 | Participating Actors | User |
 | Goal | Remove habit event from habit type |
 | Trigger | User selects the delete option |
-| Preconditions | Habit event must exist |
+| Preconditions | User must be viewing habit event |
 | Postconditions | Habit event is removed from the habit type |
 | Basic Flow | <ol><li>User selects the delete option</li><li>System removes habit event from habit type</li></ol> |
 | Exceptions |  |
 | Qualities | |
-| Constraints | |
+| Constraints | User owns habit |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 02.06.01 |
