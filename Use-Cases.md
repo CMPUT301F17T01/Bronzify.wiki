@@ -11,7 +11,7 @@
 | Trigger | User selects 'Create New Habit' |
 | Preconditions | User is logged in |
 | Postconditions | |
-| Basic Flow | <ul><li>item1</li><li>item2</li></ul> |
+| Basic Flow | <ul><li>One</li><li>Two</li></ul> |
 | Exceptions | |
 | Qualities | |
 | Constraints | |
