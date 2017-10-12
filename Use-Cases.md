@@ -21,7 +21,7 @@
 | Notes | |
 | Open Issues | |
 
-# AddAction
+# Case Name
 
 | Use Case name |  |
 | --- | --- |
