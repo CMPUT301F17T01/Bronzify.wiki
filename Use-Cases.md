@@ -54,5 +54,24 @@
 | Notes | |
 | Open Issues | |
 
+# EditHabit
+
+| Use Case Name | EditHabit |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Edits values of a chosen habit |
+| Trigger | User chooses value to edit on the view screen |
+| Preconditions | Viewing a habit |
+| Postconditions | Editable values are changed |
+| Basic Flow | <ol><li>Quantity is selected</li><li>New value is entered</li><li>User confirms changes</li><li>Habit values are changed</li></ol> |
+| Exceptions | <ul><li>Chosen values must be appropriate</li><li>User can cancel the process</li></ul> |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 01.04.01 and US 01.06.01 and US 01.02.01 |
+| Open Issues | |
+
+
 
 
