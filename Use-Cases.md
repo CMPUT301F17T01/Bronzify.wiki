@@ -101,7 +101,30 @@
 | Trigger | When user selects create new habit event  |
 | Preconditions | There must be an existing habit type |
 | Postconditions | New habit event is created |
-| Basic Flow | <ol><li>User selects create new habit event</li><li>System prompt user to enter an optional comment</li><li>System prompt user if they want add a image</li><ol><li>System prompts user to take a picture or select from gallery</li></ol></ol> |
+| Basic Flow |<ol>
+	<li>User selects create new habit event</li>
+	<li>System prompt user to enter a comment</li>
+	<li>User confirms comment</li>
+	<li>System prompt user if they want add a image</li>
+	<ol>
+		<li>User selected yes</li>
+		<ol>
+			<li>System prompts user to take a picture or select from gallery</li>
+			<ol>
+				<li>User selects take a new picture</li>
+				<li>System opens the camera</li>
+				<li>User takes a picture</li>
+				<li>System assigns picture to habbit event</li>
+				<li>User selects from gallery</li>
+				<li>System opens the gallery</li>
+				<li>User selects a picture</li>
+				<li>System assigns picture to habbit event</li>
+			</ol>
+		</ol>
+		<li>User selected no</li>
+	</ol>
+	<li>System adds habit</li>
+</ol>|
 | Exceptions | |
 | Qualities | |
 | Constraints | |
@@ -109,6 +132,7 @@
 | Excludes | |
 | Notes | |
 | Open Issues | |
+
 
 
 
