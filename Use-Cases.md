@@ -1,7 +1,7 @@
 # Use Cases
 
--[Use Case Template](#Template)
--[2. AddAction](#AddAction)
+- [Use Case Template](#Template)
+- [2. AddAction](#AddAction)
 
 # Template
 
