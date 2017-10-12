@@ -9,4 +9,4 @@
 **Priority Habits**
 - Habits with events arriving in the current day
 
-# Information Sources
+# References
