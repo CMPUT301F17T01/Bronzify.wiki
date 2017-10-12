@@ -8,7 +8,7 @@
 |[EditHabit](#edithabit)|UC 01.02.02|US 01.02.01, US 01.04.01 and US 01.06.01|
 |[DeleteHabit](#deletehabit)|UC 01.02.03|US 01.05.01|
 |[ViewPriorityHabits](#viewpriorityhabits)|UC 01.03.01|US 01.07.01|
-|[AddNewHabitEvent](#addnewhabitevent)|UC 02.01.01|US 02.01.01, US 02.02.01, and US 02.03.01|
+|[LogHabitEvent](#loghabitevent)|UC 02.01.01|US 02.01.01, US 02.02.01, and US 02.03.01|
 |[ViewHabitEvent](#viewhabitevent)|UC 02.02.01| US 02.04.01|
 |[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.05.01|
 |[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
@@ -105,7 +105,7 @@
 | Trigger | User select ‘Priority Habits’ from sidebar |
 | Preconditions | On main activity, sidebar is open |
 | Postconditions | View of habits only displays priority habits |
-| Basic Flow | <ol><li>Sidebar is opened</li><li>’Priority Habit’ button is selected</li><li>View changes</li></ol> |
+| Basic Flow | <ol><li>Sidebar is opened</li><li>’Priority Habit’ button is selected</li><li>Activity displays priority habits</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints | <ul><li>If no priority habits exist, a message notifies user on the empty view</li></ul> |
@@ -114,18 +114,18 @@
 | Notes | Satisfies US 01.07.01 |
 | Open Issues | |
 
-# AddNewHabitEvent
+# LogHabitEvent
 
-| Use Case Name | AddNewHabitEvent |
+| Use Case Name | LogHabitEvent |
 | --- | --- |
 | Participating Actors | User |
-| Goal | Create a new habit event |
-| Trigger | When user selects create new habit event  |
-| Preconditions | There must be an existing habit type |
-| Postconditions | New habit event is created |
-| Basic Flow | <ol><li>New habit type is created</li><li>Habit event is created based on type recurrence settings</li></ol> |
-| Exceptions | <ul><li>3. User provides a comment longer than 20 characters</li><li>4.i.b. and 4.i.c. User provide image larger than 65,536 bytes</li></ul> |
-| Qualities | |
+| Goal | Log habit event in history |
+| Trigger | When habit event occurs on defined date  |
+| Preconditions | There must be an existing habit type and habit event |
+| Postconditions | Habit event is logged in habit history |
+| Basic Flow | <ol><li>Habit event occurs</li><li>User is prompted to log the habit event</li><li>User selects whether they completed the event</li><li>Habit is logged with state user chose</li></ol> |
+| Exceptions | <ul><li> User provides a comment longer than 20 characters</li><li> User provide image larger than 65,536 bytes</li></ul> |
+| Qualities | If user does not respond to prompt, considered incomplete |
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul>|
 | Includes | |
 | Excludes | Adding habit event to habit history |
