@@ -1,16 +1,18 @@
 # Use Cases
 ##### _Note: Not final_
 
-* [1. AddNewHabitType](#addnewhabittype)
-* [2. ViewHabit](#viewhabit)
-* [3. EditHabit](#edithabit)
-* [4. DeleteHabit](#deletehabit)
-* [5. ViewPriorityHabits](#viewpriorityhabits)
-* [6. AddNewHabitEvent](#addnewhabitevent)
-* [7. ViewHabitEvent](#viewhabitevent)
-* [8. EditHabitEvent](#edithabitevent)
-* [9. DeleteHabitEvent](#deletehabitevent)
-* [#. OfflineUpdate](#offlineupdate)
+|Use Case|Use Case Number|User Stories|
+|---|---|----|
+|[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and 01.06.01|
+|[ViewHabit](#viewhabit)|||
+|[EditHabit](#edithabit)|||
+|[DeleteHabit](#deletehabit)|||
+|[ViewPriorityHabits](#viewpriorityhabits)|||
+|[AddNewHabitEvent](#addnewhabitevent)|||
+|[ViewHabitEvent](#viewhabitevent)|||
+|[EditHabitEvent](#edithabitevent)|||
+|[DeleteHabitEvent](#deletehabitevent)|||
+|[OfflineUpdate](#offlineupdate)|||
 
 # AddNewHabitType
 
