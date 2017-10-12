@@ -9,6 +9,10 @@
 **Priority Habits**
 - Habits with events arriving in the current day
 
+**Activity**
+- Android Activity screen, describes a new 'page' within the app
+
+
 # References
 
 ## 3rd Party Code
