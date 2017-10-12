@@ -108,14 +108,15 @@
 | Trigger | When user selects create new habit event  |
 | Preconditions | There must be an existing habit type |
 | Postconditions | New habit event is created |
-| Basic Flow |<ol><li>User selects create new habit event</li><li>System prompt user to enter a comment</li><li>User confirms comment</li><li>System prompt user if they want add a image</li><ol><li>User selected yes</li><ol><li>System prompts user to take a picture or select from gallery</li><ol><li>User selects take a new picture</li><li>System opens the camera</li><li>User takes a picture</li><li>System assigns picture to habit event</li></ol><br><ol><li>User selects from gallery</li><li>System opens the gallery</li><li>User selects a picture</li><li>System assigns picture to habit event</li></ol></ol><li>User selected no</li></ol><li>System adds habit</li></ol>|
-| Exceptions | |
+| Basic Flow |<ol><li>User selects create new habit event</li><li>System prompt user to enter a comment</li><li>User enters or/and confirms comment</li><li>System prompt user if they want add a image</li><ol><li>User selected yes</li><ol><li>System prompts user to take a picture or select from gallery</li><li>User selects take a new picture</li><ol><li>System opens the camera</li><li>User takes a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol><li>User selects from gallery</li><ol><li>System opens the gallery</li><li>User selects a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol></ol><li>User selected no</li></ol><li>System adds habit event</li></ol>|
+| Exceptions | <ul><li>3. User provides a comment longer than 20 characters</li><li>4.i.b. and 4.i.c. User provide image larger than 65,536 bytes</li></ul> |
 | Qualities | |
-| Constraints | |
+| Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul>|
 | Includes | |
-| Excludes | |
-| Notes | |
+| Excludes | Adding habit event to habit history |
+| Notes | Satisfies US 02.01.01, US 02.02.01, US 02.03.01, and US 06.01.01 |
 | Open Issues | |
+
 
 # OfflineUpdate
 
