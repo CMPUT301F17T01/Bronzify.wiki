@@ -2,9 +2,24 @@
 
 ## Use Cases For Project Part 4
 
-* CreateNewHabit FOR SOMEDATE (PLEASE REPLACE)
+* AddNewHabitType
+* ViewHabit
+* EditHabit
+* DeleteHabit
+* AddNewHabitEvent
+* ViewHabitEvent
+* EditHabitEvent
+* DeleteHabitEvent
+* HabitHistory
 
 ## Use Cases For Project Part 5
+
+* FilteringHabitHistory
+* FilteringHabitHistoryComment
+* AttachMap
+* MapView
+* MapViewFilter
+* OfflineUpdate
 
 * AddMap FOR SOMEDATE (PLEASE REPLACE)
 
