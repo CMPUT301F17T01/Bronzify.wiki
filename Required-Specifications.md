@@ -5,7 +5,7 @@
 |---|---|----|
 |[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and US 01.06.01|
 |[ViewHabit](#viewhabit)|UC 01.02.01|US 01.03.01 and US 01.08.01|
-|[EditHabit](#edithabit)|UC 01.02.02|US 01.04.01 and US 01.06.01|
+|[EditHabit](#edithabit)|UC 01.02.02|US 01.02.01, US 01.04.01 and US 01.06.01|
 |[DeleteHabit](#deletehabit)|UC 01.02.03|US 01.05.01|
 |[ViewPriorityHabits](#viewpriorityhabits)|UC 01.03.01|US 01.07.01|
 |[AddNewHabitEvent](#addnewhabitevent)|UC 02.01.01|US 02.01.01, US 02.02.01, and US 02.03.01|
@@ -38,7 +38,7 @@
 | Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies US 01.01.01, US 01.06.01 and US 01.02.01 |
+| Notes | Satisfies US 01.01.01, US 01.02.01 and US 01.06.01 |
 | Open Issues | |
 
 # ViewHabit
@@ -49,7 +49,7 @@
 | Goal | View habit information |
 | Trigger | User selects existing habit |
 | Preconditions | Viewing list of habits |
-| Postconditions | None specified |
+| Postconditions |  |
 | Basic Flow | <ol><li>Habit is selected</li><li>Habit information is displayed</li></ol> |
 | Exceptions | <ul><li>Habit must exist</li><li>User can exit the view</li></ul> |
 | Qualities | System feels responsive and reacts quickly |
@@ -75,7 +75,7 @@
 | Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies US 01.04.01, US 01.06.01 and US 01.02.01 |
+| Notes | Satisfies US 01.02.01, US 01.04.01 and US 01.06.01 |
 | Open Issues | |
 
 # DeleteHabit
@@ -90,7 +90,7 @@
 | Basic Flow | <ol><li>Deletion button is pressed</li><li>User confirms deletion</li><li>Habit is deleted</li></ol> |
 | Exceptions | <ul><li>Habit must exist</li><li>User can cancel the process</li></ul> |
 | Qualities | System feels responsive and reacts quickly |
-| Constraints | none |
+| Constraints |  |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 01.05.01 |
@@ -106,7 +106,7 @@
 | Preconditions | On main activity, sidebar is open |
 | Postconditions | View of habits only displays priority habits |
 | Basic Flow | <ol><li>Sidebar is opened</li><li>’Priority Habit’ button is selected</li><li>View changes</li></ol> |
-| Exceptions | none |
+| Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints | <ul><li>If no priority habits exist, a message notifies user on the empty view</li></ul> |
 | Includes | |
@@ -123,7 +123,7 @@
 | Trigger | When user selects create new habit event  |
 | Preconditions | There must be an existing habit type |
 | Postconditions | New habit event is created |
-| Basic Flow |<ol><li>User selects create new habit event</li><li>System prompt user to enter a comment</li><li>User enters or/and confirms comment</li><li>System prompt user if they want add a image</li><ol><li>User selected yes</li><ol><li>System prompts user to take a picture or select from gallery</li><li>User selects take a new picture</li><ol><li>System opens the camera</li><li>User takes a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol><li>User selects from gallery</li><ol><li>System opens the gallery</li><li>User selects a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol></ol><li>User selected no</li></ol><li>System adds habit event</li></ol>|
+| Basic Flow ||
 | Exceptions | <ul><li>3. User provides a comment longer than 20 characters</li><li>4.i.b. and 4.i.c. User provide image larger than 65,536 bytes</li></ul> |
 | Qualities | |
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul>|
@@ -159,8 +159,7 @@
 | Trigger | User selects the edit option |
 | Preconditions | Habit event must exist |
 | Postconditions | Habit event’s details are updated |
-| Basic Flow | <ol><li>User selects the edit option</li><li>System allows user to enter new details</li><li>User enters new details</li><li>User selects save</li><li>System updates habit event’s details</li></ol> |
-| Exceptions | <ul><li>3. User provides a comment longer than 20 characters or provides an image larger than 65,536 bytes</li></ul>   |
+| Basic Flow | <ol><li>User selects create new habit event</li><li>System prompt user to enter a comment</li><li>User enters or/and confirms comment</li><li>System prompt user if they want add a image</li><ol><li>User selected yes</li><ol><li>System prompts user to take a picture or select from gallery</li><li>User selects take a new picture</li><ol><li>System opens the camera</li><li>User takes a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol><li>User selects from gallery</li><ol><li>System opens the gallery</li><li>User selects a picture</li><li>System assigns picture to habit event</li><li>Go to 5.</li></ol></ol><li>User selected no</li></ol><li>System adds habit event</li></ol>  |
 | Qualities | |
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul> |
 | Includes | |
@@ -192,8 +191,8 @@
 | --- | --- |
 | Participating Actors | User |
 | Goal | Filter habit history |
-| Trigger | User selects filter |
-| Preconditions | <ul><li>User is on habit view</li></ul> |
+| Trigger | User selects habit history |
+| Preconditions | User is on habit view |
 | Postconditions | Habit view is filtered and updated |
 | Basic Flow | User selects Habit view tab  |
 | Exceptions | No habits created |
@@ -211,7 +210,7 @@
 | Participating Actors | User |
 | Goal | Filter habit history |
 | Trigger | User selects filter |
-| Preconditions | <ul><li>User is on habit view</li><li></li></ul> |
+| Preconditions | User is on habit view |
 | Postconditions | Habit view is filtered and updated |
 | Basic Flow | <ol><li>User enters filtering text to search bar</li><li>List is updated and the items are displayed</li></ol>  |
 | Exceptions | No items match the search filter |
@@ -229,7 +228,7 @@
 | Participating Actors | User |
 | Goal | Filter habit history comments |
 | Trigger | User selects filter |
-| Preconditions | <ul><li>User is on habit view</li></ul> |
+| Preconditions | User is on habit view |
 | Postconditions | Habit view is filtered and updated |
 | Basic Flow | <ol><li>User enters filtering text to search bar</li><li>List is updated and the items are displayed</li></ol>  |
 | Exceptions | No items match the search filter |
@@ -255,7 +254,7 @@
 | Constraints | |
 | Includes | |
 | Excludes | |
-| Notes | This is simply the request being sent. Satisfies 05.01.01 |
+| Notes | Satisfies US 05.01.01 |
 | Open Issues | |
 
 # AcceptNewUserRequest
@@ -273,7 +272,7 @@
 | Constraints | |
 | Includes | |
 | Excludes | |
-| Notes | This is simply the request being sent |
+| Notes | Satisfies US 05.02.01 |
 | Open Issues | |
 
 # ViewFriendsHabits
@@ -291,7 +290,7 @@
 | Constraints | |
 | Includes | |
 | Excludes | |
-| Notes |  |
+| Notes | Satisfies US 05.03.01 |
 | Open Issues | |
 
 # AttachMap
@@ -309,7 +308,7 @@
 | Constraints |  |
 | Includes |  |
 | Excludes |  |
-| Notes |  |
+| Notes | Satisfies US 06.01.01 and US 06.04.01 |
 | Open Issues |  |
 
 # MapView
@@ -327,7 +326,7 @@
 | Constraints |  |
 | Includes |  |
 | Excludes |  |
-| Notes |  |
+| Notes | Satisfies US 06.02.01 |
 | Open Issues |  |
 
 # MapViewFilter
@@ -345,7 +344,7 @@
 | Constraints |  |
 | Includes |  |
 | Excludes |  |
-| Notes |  |
+| Notes | Satisfies US 06.03.01 |
 | Open Issues |  |
 
 
@@ -359,9 +358,9 @@
 | Preconditions | Changes have been stored locally |
 | Postconditions | Server is updated according to local changes |
 | Basic Flow | <ol><li>User makes changes while offline</li><li>User comes online</li><li>Server is updated according to local changes</li></ol> |
-| Exceptions | none |
+| Exceptions |  |
 | Qualities | System feels responsive and reacts quickly, user is notified that updates have been applied |
-| Constraints | none |
+| Constraints |  |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 07.01.01 |
