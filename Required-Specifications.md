@@ -191,12 +191,12 @@
 | --- | --- |
 | Participating Actors | User |
 | Goal | Filter habit history |
-| Trigger | User selects habit history |
-| Preconditions | User is on habit view |
-| Postconditions | Habit view is filtered and updated |
-| Basic Flow | User selects Habit view tab  |
-| Exceptions | No habits created |
-| Qualities | System feels responsive and reacts quickly |
+| Trigger | User selects habit history from sidebar |
+| Preconditions | User has access to sidebar |
+| Postconditions | Habit history is displayed |
+| Basic Flow | <ol><li>User selects selects 'view habit history'</li><li>habit history is displayed</li></ol>  |
+| Exceptions |  |
+| Qualities | No habits events exist, user is informed |
 | Constraints |  |
 | Includes |  |
 | Excludes |  |
@@ -209,35 +209,18 @@
 | --- | --- |
 | Participating Actors | User |
 | Goal | Filter habit history |
-| Trigger | User selects filter |
-| Preconditions | User is on habit view |
+| Trigger | User types in history search bar |
+| Preconditions | User is on habit history view |
 | Postconditions | Habit view is filtered and updated |
-| Basic Flow | <ol><li>User enters filtering text to search bar</li><li>List is updated and the items are displayed</li></ol>  |
+| Basic Flow | <ol><li>User enters filtering text to search bar</li><li>User chooses whether to filter by types or comments</li><li>List is updated and the items are displayed</li></ol>  |
 | Exceptions | No items match the search filter |
-| Qualities | System feels responsive and reacts quickly |
+| Qualities |  |
 | Constraints |  |
 | Includes |  |
 | Excludes |  |
-| Notes | Satisfies US 04.02.01 |
+| Notes | Satisfies US 04.02.01 and US 04.03.01|
 | Open Issues |  |
 
-# FilteringHabitHistoryComment
-
-| Use Case name | FilterHabitHistoryComment |
-| --- | --- |
-| Participating Actors | User |
-| Goal | Filter habit history comments |
-| Trigger | User selects filter |
-| Preconditions | User is on habit view |
-| Postconditions | Habit view is filtered and updated |
-| Basic Flow | <ol><li>User enters filtering text to search bar</li><li>List is updated and the items are displayed</li></ol>  |
-| Exceptions | No items match the search filter |
-| Qualities | System feels responsive and reacts quickly |
-| Constraints |  |
-| Includes |  |
-| Excludes |  |
-| Notes | Satisfies US 04.03.01 |
-| Open Issues |  |
 
 # FollowNewUserRequest
 
@@ -246,9 +229,9 @@
 | Participating Actors | User, FollowedUser |
 | Goal | User follows another user based on their userID |
 | Trigger | The User chooses the 'add friend' button |
-| Preconditions | The User is not already following the FollowedUser |
+| Preconditions | <ul><li>The User is not already following the FollowedUser</li><li>User can access sidebar</li><ul> |
 | Postconditions | On success, the FollowedUser will now have a request from User  |
-| Basic Flow |<ol><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
+| Basic Flow |<ol><li>User selects 'add friend'</li><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
 | Exceptions | If there is no matching user |
 | Qualities | |
 | Constraints | |
