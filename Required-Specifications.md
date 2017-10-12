@@ -1,12 +1,12 @@
 # Use Cases
 
-- [1. AddNewHabitType](#addnewhabittype)
-- [2. ViewHabit](#viewhabit)
-- [3. EditHabit](#edithabit)
-- [4. DeleteHabit](#deletehabit)
-- [5. ViewPriorityHabits](#viewpriorityhabits)
-- [6. AddNewHabitEvent](#addnewhabitevent)
-- [1. AddNewHabitType](#addnewhabittype)
+* [1. AddNewHabitType](#addnewhabittype)
+* [2. ViewHabit](#viewhabit)
+* [3. EditHabit](#edithabit)
+* [4. DeleteHabit](#deletehabit)
+* [5. ViewPriorityHabits](#viewpriorityhabits)
+* [6. AddNewHabitEvent](#addnewhabitevent)
+* [#. OfflineUpdate](#offlineupdate)
 
 # AddNewHabitType
 
@@ -14,7 +14,7 @@
 | --- | --- |
 | Participating Actors | User |
 | Goal | Create a new habit type |
-| Trigger | User selects 'Create New Habit' |
+| Trigger | User selects create new habit |
 | Preconditions | On main activity |
 | Postconditions | New habit type is created |
 | Basic Flow | <ol><li>New Habit button is selected</li><li>New Habit activity is displayed</li><li>User enters desired values</li><li>User confirms selections</li><li>New habit type is created</li></ol> |
