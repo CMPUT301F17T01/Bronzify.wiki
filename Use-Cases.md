@@ -1,5 +1,6 @@
 # Use Cases
 
+[Sample Anchor](#example-anchor)
 | Use Case name |  |
 | --- | --- |
 | Participating Actors | |
@@ -14,3 +15,4 @@
 | Includes | |
 | Excludes | |
 | Notes | |
+| Open Issues | |
