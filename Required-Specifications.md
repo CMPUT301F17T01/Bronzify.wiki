@@ -72,7 +72,7 @@
 | Basic Flow | <ol><li>Quantity is selected</li><li>New value is entered</li><li>User confirms changes</li><li>Habit values are changed</li></ol> |
 | Exceptions | <ul><li>Chosen values must be appropriate</li><li>User can cancel the process</li></ul> |
 | Qualities | <ul><li>System feels responsive and reacts quickly</li><li>Habits should have a plan for what days of the week it should occur</li></ul> |
-| Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>The habit belongs to the user</li></ul> |
+| Constraints | <ul><li>Habit titles can be no more than 20 characters long</li><li>Habit reason can be no more than 30 characters</li><li>The habit viewed belongs to the user</li></ul> |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 01.02.01, US 01.04.01 and US 01.06.01 |
