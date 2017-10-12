@@ -38,22 +38,6 @@
 | Notes | Satisfies 01.03.0 |
 | Open Issues | |
 
-| Use Case Name | AddNewHabitEvent |
-| --- | --- |
-| Participating Actors | User |
-| Goal | Create a new habit event |
-| Trigger | When user selects create new habit event  |
-| Preconditions | There must be an existing habit type |
-| Postconditions | New habit event is created |
-| Basic Flow | <ol><li>User selects create new habit event</li><li>System prompt user to enter an optional comment</li><li>System prompt user if they want add a image</li><ol><li>System prompts user to take a picture or select from gallery</li></ol></ol> |
-| Exceptions | |
-| Qualities | |
-| Constraints | |
-| Includes | |
-| Excludes | |
-| Notes | |
-| Open Issues | |
-
 # EditHabit
 
 | Use Case Name | EditHabit |
@@ -71,6 +55,26 @@
 | Excludes | |
 | Notes | Satisfies US 01.04.01 and US 01.06.01 and US 01.02.01 |
 | Open Issues | |
+
+# AddNewHabitEvent
+
+| Use Case Name | AddNewHabitEvent |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Create a new habit event |
+| Trigger | When user selects create new habit event  |
+| Preconditions | There must be an existing habit type |
+| Postconditions | New habit event is created |
+| Basic Flow | <ol><li>User selects create new habit event</li><li>System prompt user to enter an optional comment</li><li>System prompt user if they want add a image</li><ol><li>System prompts user to take a picture or select from gallery</li></ol></ol> |
+| Exceptions | |
+| Qualities | |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes | |
+| Open Issues | |
+
+
 
 
 
