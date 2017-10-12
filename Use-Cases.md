@@ -56,6 +56,24 @@
 | Notes | Satisfies US 01.04.01 and US 01.06.01 and US 01.02.01 |
 | Open Issues | |
 
+# DeleteHabit
+
+| Use Case Name | DeleteHabit |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Deletes chosen habit |
+| Trigger | User selects ‘Delete Habit’ from view screen |
+| Preconditions | Viewing a habit |
+| Postconditions | Habit is deleted |
+| Basic Flow | <ol><li>Deletion button is pressed</li><li>User confirms deletion</li><li>Habit is deleted</li></ol> |
+| Exceptions | <ul><li>Habit must exist</li><li>User can cancel the process</li></ul> |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints | none |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 01.05.01 |
+| Open Issues | |
+
 # AddNewHabitEvent
 
 | Use Case Name | AddNewHabitEvent |
