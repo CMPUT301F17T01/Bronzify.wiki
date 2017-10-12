@@ -1,6 +1,6 @@
 # Use Cases
 
-(#example-anchor)
+[Use case 1](#example-anchor)
 
 | Use Case name |  |
 | --- | --- |
