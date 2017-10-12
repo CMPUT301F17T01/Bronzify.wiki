@@ -7,4 +7,4 @@ A simple and intuitive Android application that can help start good (or bad) hab
 * Kevin de Haan
 * Noah Kryzanowski
 * Owen McLeod
-### _Note: Changing page name resets revisions_
+### _Note: changing page names clear previous revisions_
