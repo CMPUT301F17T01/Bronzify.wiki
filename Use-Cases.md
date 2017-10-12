@@ -74,6 +74,24 @@
 | Notes | Satisfies US 01.05.01 |
 | Open Issues | |
 
+# ViewPriorityHabits
+
+| Use Case Name | ViewPriorityHabits |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Display list of habit events happening today |
+| Trigger | User select ‘Priority Habits’ from sidebar |
+| Preconditions | On main activity, sidebar is open |
+| Postconditions | View of habits only displays priority habits |
+| Basic Flow | <ol><li>Sidebar is opened</li><li>’Priority Habit’ button is selected</li><li>View changes</li></ol> |
+| Exceptions | none |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints | <ul><li>If no priority habits exist, a message notifies user on the empty view</li></ul> |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 01.07.01 |
+| Open Issues | |
+
 # AddNewHabitEvent
 
 | Use Case Name | AddNewHabitEvent |
