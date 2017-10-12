@@ -1,4 +1,4 @@
-# Glossary and Information Sources
+# Glossary
 
 **Habit Type**
 - Also known casually as a Habit. Habit types have habit events that occur on set times
@@ -8,3 +8,5 @@
 
 **Priority Habits**
 - Habits with events arriving in the current day
+
+# Information Sources
