@@ -90,7 +90,7 @@
 | Basic Flow | <ol><li>Deletion button is pressed</li><li>User confirms deletion</li><li>Habit is deleted</li></ol> |
 | Exceptions | <ul><li>Habit must exist</li><li>User can cancel the process</li></ul> |
 | Qualities | System feels responsive and reacts quickly |
-| Constraints |  |
+| Constraints | The habit must belong to the user |
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 01.05.01 |
