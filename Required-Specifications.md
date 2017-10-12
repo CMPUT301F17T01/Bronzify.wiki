@@ -177,6 +177,61 @@
 | Notes | Satisfies US 02.06.01 |
 | Open Issues | |
 
+# FilteringHabitHistory
+
+| Use Case name | FilterHabitHistory |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Filter habit history |
+| Trigger | User selects filter |
+| Preconditions | <ul><li>User is on habit view</li><li></li></ul> |
+| Postconditions | Habit view is filtered and updated |
+| Basic Flow | <ol><li>User enters filtering text to search bar</li><li>List is updated and the items are displayed</li></ol>  |
+| Exceptions | No items match the search filter |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes |  |
+| Excludes |  |
+| Notes | Satisfies US 04.02.01 |
+| Open Issues |  |
+
+# FilteringHabitHistoryComment
+
+| Use Case name | FilterHabitHistoryComment |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Filter habit history comments |
+| Trigger | User selects filter |
+| Preconditions | <ul><li>User is on habit view</li></ul> |
+| Postconditions | Habit view is filtered and updated |
+| Basic Flow | <ol><li>User enters filtering text to search bar</li><li>List is updated and the items are displayed</li></ol>  |
+| Exceptions | No items match the search filter |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes |  |
+| Excludes |  |
+| Notes | Satisfies US 04.03.01 |
+| Open Issues |  |
+
+# HabitHistory
+
+| Use Case name | HabitHistory |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Filter habit history |
+| Trigger | User selects filter |
+| Preconditions | <ul><li>User is on habit view</li><li></li></ul> |
+| Postconditions | Habit view is filtered and updated |
+| Basic Flow | User selects Habit view tab  |
+| Exceptions | No habits created |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes |  |
+| Excludes |  |
+| Notes | Satisfies US 04.01.01 |
+| Open Issues |  |
+
+
 # OfflineUpdate
 
 | Use Case Name | OfflineUpdate |
