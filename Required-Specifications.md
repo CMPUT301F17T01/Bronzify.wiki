@@ -244,9 +244,9 @@
 | Participating Actors | User |
 | Goal | User can choose to attach map to habit |
 | Trigger |  User chooses map  |
-| Preconditions |  |
+| Preconditions | Habit Event must exist, Valid Location Services |
 | Postconditions |  |
-| Basic Flow |  |
+| Basic Flow | <ol><li>User selects habit event</li><li>System displays habit event details</li><li>User clicks on map tab</li><li>System displays a blank map with current location, prompts user to log location</li><li>User selects log the location</li><li>System adds current location to current habit event</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints |  |
@@ -262,9 +262,9 @@
 | Participating Actors | User |
 | Goal | User can view a map of habit filtered habit events |
 | Trigger |  User selects map |
-| Preconditions |  |
+| Preconditions | Habit Event must exist, Valid Location Services |
 | Postconditions |  |
-| Basic Flow |  |
+| Basic Flow | <ol><li>User filters habit event history</li><li>System displays filtered habit history</li><li>User clicks on map tab</li><li>System displays a map with all locations of filtered habit events</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints |  |
@@ -280,9 +280,9 @@
 | Participating Actors | User |
 | Goal | User can view a map of habit filtered habit events |
 | Trigger |  User selects map |
-| Preconditions |  |
+| Preconditions | Habit Event must exist, Valid Location Services |
 | Postconditions |  |
-| Basic Flow |  |
+| Basic Flow | <ol><li>User selects Map tab under Friends view</li><li>System displays map with all recent habit events of Friends</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints |  |
