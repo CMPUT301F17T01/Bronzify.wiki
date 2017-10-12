@@ -11,7 +11,7 @@
 | Trigger | User selects 'Create New Habit' |
 | Preconditions | User is logged in |
 | Postconditions | |
-| Basic Flow | * sdf* asdf* asdf |
+| Basic Flow | sdfsd </br> sdfsd </br> |
 | Exceptions | |
 | Qualities | |
 | Constraints | |
