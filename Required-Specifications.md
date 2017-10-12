@@ -3,7 +3,7 @@
 
 |Use Case|Use Case Number|User Stories Satisfies|
 |---|---|----|
-|[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and 01.06.01|
+|[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and US 01.06.01|
 |[ViewHabit](#viewhabit)|UC 01.02.01|US 01.03.01 and US 01.08.01|
 |[EditHabit](#edithabit)|UC 01.03.01|US 01.02.01, US 01.04.01, and US 01.06.01|
 |[DeleteHabit](#deletehabit)|UC 01.04.01|US 01.05.01|
@@ -233,6 +233,61 @@
 | Excludes |  |
 | Notes | Satisfies US 04.03.01 |
 | Open Issues |  |
+
+# AttachMap
+
+| Use Case name | AttachMap |
+| --- | --- |
+| Participating Actors | User |
+| Goal | User can choose to attach map to habit |
+| Trigger |  User chooses map  |
+| Preconditions |  |
+| Postconditions |  |
+| Basic Flow |  |
+| Exceptions |  |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes |  |
+| Excludes |  |
+| Notes |  |
+| Open Issues |  |
+
+# MapView
+
+| Use Case name | MapView |
+| --- | --- |
+| Participating Actors | User |
+| Goal | User can view a map of habit filtered habit events |
+| Trigger |  User selects map |
+| Preconditions |  |
+| Postconditions |  |
+| Basic Flow |  |
+| Exceptions |  |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes |  |
+| Excludes |  |
+| Notes |  |
+| Open Issues |  |
+
+# MapViewFilter
+
+| Use Case name | MapView |
+| --- | --- |
+| Participating Actors | User |
+| Goal | User can view a map of habit filtered habit events |
+| Trigger |  User selects map |
+| Preconditions |  |
+| Postconditions |  |
+| Basic Flow |  |
+| Exceptions |  |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes |  |
+| Excludes |  |
+| Notes |  |
+| Open Issues |  |
+
 
 # OfflineUpdate
 
