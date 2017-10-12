@@ -122,9 +122,58 @@
 | Open Issues | |
 
 # ViewHabitEvent
+
+| Use Case Name | ViewHabitEvent  |
+| --- | --- |
+| Participating Actors | User |
+| Goal | View the habit event’s comment, image, and map |
+| Trigger | User selects a habit event |
+| Preconditions | Habit event must exist |
+| Postconditions | Habit event’s details are displayed |
+| Basic Flow | <ol><li>User selects a habit event</li><li>System displays all information</li></ol> |
+| Exceptions | |
+| Qualities | |
+| Constraints |  |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 02.04.01 |
+| Open Issues | |
+
 # EditHabitEvent
+
+| Use Case Name | EditHabitEvent |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Change a habit event’s details |
+| Trigger | User selects the edit option |
+| Preconditions | Habit event must exist |
+| Postconditions | Habit event’s details are updated |
+| Basic Flow | <ol><li>User selects the edit option</li><li>System allows user to enter new details</li><li>User enters new details</li><li>User selects save</li><li>System updates habit event’s details</li></ol> |
+| Exceptions | <ul><li>3. User provides a comment longer than 20 characters or provides an image larger than 65,536 bytes</li></ul>   |
+| Qualities | |
+| Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul> |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 02.05.01 |
+| Open Issues | |
+
 # DeleteHabitEvent
 
+| Use Case Name | DeleteHabitEvent |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Remove habit event from habit type |
+| Trigger | User selects the delete option |
+| Preconditions | Habit event must exist |
+| Postconditions | Habit event is removed from the habit type |
+| Basic Flow | <ol><li>User selects the delete option</li><li>System removes habit event from habit type</li></ol> |
+| Exceptions |  |
+| Qualities | |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 02.06.01 |
+| Open Issues | |
 
 # OfflineUpdate
 
