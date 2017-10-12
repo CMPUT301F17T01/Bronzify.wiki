@@ -1,6 +1,12 @@
 # Use Cases
 
-- [1. AddNewAction](#addnewhabittype)
+- [1. AddNewHabitType](#addnewhabittype)
+- [2. ViewHabit](#viewhabit)
+- [3. EditHabit](#edithabit)
+- [4. DeleteHabit](#deletehabit)
+- [5. ViewPriorityHabits](#viewpriorityhabits)
+- [6. AddNewHabitEvent](#addnewhabitevent)
+- [1. AddNewHabitType](#addnewhabittype)
 
 # AddNewHabitType
 
@@ -111,7 +117,7 @@
 | Notes | |
 | Open Issues | |
 
-#OfflineUpdate
+# OfflineUpdate
 
 | Use Case Name | OfflineUpdate |
 | --- | --- |
