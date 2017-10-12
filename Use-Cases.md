@@ -32,11 +32,12 @@
 | Basic Flow | <ol><li>Habit is selected</li><li>Habit information is displayed</li></ol> |
 | Exceptions | <ul><li>Habit must exist</li><li>User can exit the view</li></ul> |
 | Qualities | System feels responsive and reacts quickly |
-| Constraints | none |
+| Constraints | A stacked bar graph displays a ratio of completed to uncompleted |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies 01.03.0 |
+| Notes | Satisfies 01.03.0 and 01.08.01 |
 | Open Issues | |
+
 
 # EditHabit
 
