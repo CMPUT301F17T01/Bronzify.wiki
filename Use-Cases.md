@@ -1,6 +1,7 @@
 # Use Cases
 
-[Sample Anchor](#example-anchor)
+(#example-anchor)
+
 | Use Case name |  |
 | --- | --- |
 | Participating Actors | |
