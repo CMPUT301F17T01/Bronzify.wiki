@@ -1,6 +1,9 @@
 # Use Cases
 
-[Use case 1](#example-anchor)
+[Use case 1](#case1)
+[Use case 2](#case2)
+
+# case1
 
 | Use Case name |  |
 | --- | --- |
@@ -18,7 +21,7 @@
 | Notes | |
 | Open Issues | |
 
-[Use case 2](#example-anchor2)
+# case2
 
 | Use Case name |  |
 | --- | --- |
