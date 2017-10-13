@@ -74,12 +74,12 @@ Note: All completion dates are approximates and should be used as guidelines.
 
 ### Complete by: Week of Nov. 30 - Dec. 3
 * ViewProfile (UC 07.01.01)
+    * Assigned To: TBD
 * EditProfile (UC 07.02.01)
-
-### Complete by: Week of Dec. 3 - Dec. 4
+    * Assigned To: TBD
 * Additional WOW factors
 
-### Polish:
+### Polish: Dec. 3 - Dec. 4
 * Remove as many bugs as possible
 * Make sure the full application works
 
