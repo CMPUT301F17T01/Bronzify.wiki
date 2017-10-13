@@ -1,7 +1,3 @@
-# TODO (REMOVE WHEN COMPLETED)
-* Dates for Project Part 5
-***
-
 # Release Plan
 Note: All completion dates are approximates and should be used as guidelines. 
 
