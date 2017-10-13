@@ -275,34 +275,34 @@
 | Notes | Satisfies US 05.03.01 |
 | Open Issues | |
 
-# AttachMap
+# HabitEventMap
 
 | Use Case name | AttachMap |
 | --- | --- |
 | Participating Actors | User |
-| Goal | User can choose to attach map to habit |
-| Trigger |  User chooses map  |
-| Preconditions | Habit Event must exist, Valid Location Services |
-| Postconditions |  |
-| Basic Flow | <ol><li>User selects Feed tab under Friends view</li><li>System displays all recent habit events of Friends currently following</li></ol> |
+| Goal | User can choose to attach map to habit event |
+| Trigger |  User selects use location  |
+| Preconditions | Editing Habit event|
+| Postconditions | Habit even has a location |
+| Basic Flow | <ol><li>User selects Map pane while editing habit event</li><li>System shows location, button to add location to even</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
-| Constraints |  |
+| Constraints | Valid Location Services |
 | Includes |  |
 | Excludes |  |
 | Notes | Satisfies US 06.01.01 and US 06.04.01 |
 | Open Issues |  |
 
-# MapView
+# MyMapView
 
 | Use Case name | MapView |
 | --- | --- |
 | Participating Actors | User |
-| Goal | User can view a map of habit filtered habit events |
-| Trigger |  User selects map |
-| Preconditions | Habit Event must exist, Valid Location Services |
-| Postconditions |  |
-| Basic Flow | <ol><li>User filters habit event history</li><li>System displays filtered habit history</li><li>User clicks on map tab</li><li>System displays a map with all locations of filtered habit events</li></ol> |
+| Goal | User can view a map of nearby habit events |
+| Trigger |  User selects My Map from the sidebar|
+| Preconditions | Valid Location Services, Viewing the sidebar |
+| Postconditions | User is viewing a map showing nearby habit events |
+| Basic Flow | <ol><li>User selects My Map from the sidebar/li><li>User selects My Map from the sidebar/li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints |  |
