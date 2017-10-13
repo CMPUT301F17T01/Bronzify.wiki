@@ -258,18 +258,18 @@
 | Notes | Satisfies US 05.02.01 |
 | Open Issues | |
 
-# ViewFriendsHabits
+# ViewFeedHabits
 
-| Use Case Name | ViewFriendsHabits |
+| Use Case Name | ViewFeedHabits |
 | --- | --- |
-| Participating Actors | User, RequestFromUser |
-| Goal | User can view friends following feed |
-| Trigger | The User selects button |
-| Preconditions | The User is not already following the FollowedUser |
-| Postconditions | On success, the FollowedUser will now have a request from User  |
-| Basic Flow | <ol><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
-| Exceptions |If there is no matching user |
-| Qualities | |
+| Participating Actors | User |
+| Goal | User views habits from users they are following |
+| Trigger | User select 'my feed' from sidebar |
+| Preconditions | User can access sidebar |
+| Postconditions | User is viewing their feed  |
+| Basic Flow | <ol><li>User selects 'my feed'</li><li>User views their feed</li></ol> |
+| Exceptions | |
+| Qualities | If no habit types exist, user is informed |
 | Constraints | |
 | Includes | |
 | Excludes | |
