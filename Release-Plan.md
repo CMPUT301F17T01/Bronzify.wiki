@@ -81,7 +81,7 @@ Note: All completion dates are approximates and should be used as guidelines.
 * EditProfile (UC 07.02.01)
 
 ### Complete by: Week of Dec. 3 - Dec. 4
-* More wow factors
+* Additional WOW factors
 
 ### Polish:
 * Remove as many bugs as possible
