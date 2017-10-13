@@ -18,7 +18,7 @@ Noah is a sharpshooter with an eye for details. His front-end expertise takes us
 
 ### Owen McLeod
 
-Owen is an expert in space law, graph theory and alchemy. His different coding methodology from his swimming desk is unique worldwide.
+Owen is an expert in space law, graph theory, and alchemy.
 
 ###### _Disclaimer:_
 ###### _This section is not serious. All bios were written by Owen_
