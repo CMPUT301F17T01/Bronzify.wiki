@@ -1,7 +1,5 @@
 # Use Cases
 
-##### _Note: Not final_
-
 |Use Case|Use Case Number|User Stories Satisfies|
 |---|---|----|
 |[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and US 01.06.01|
