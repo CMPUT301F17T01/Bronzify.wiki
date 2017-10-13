@@ -7,9 +7,9 @@
 |[EditHabit](#edithabit)|UC 01.02.02|US 01.02.01, US 01.04.01 and US 01.06.01|
 |[DeleteHabit](#deletehabit)|UC 01.02.03|US 01.05.01|
 |[ViewPriorityHabits](#viewpriorityhabits)|UC 01.03.01|US 01.07.01|
-|[LogHabitEvent](#loghabitevent)|UC 02.01.01|US 02.01.01, US 02.02.01, and US 02.03.01|
+|[LogHabitEvent](#loghabitevent)|UC 02.01.01|US 02.01.01|
 |[ViewHabitEvent](#viewhabitevent)|UC 02.02.01| US 02.04.01|
-|[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.05.01|
+|[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.02.01, US 02.03.01, and US 02.05.01|
 |[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
 |[HabitHistory](#habithistory)| UC 03.01.01| US 04.01.01|
 |[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 and US 03.02.02 |
@@ -138,7 +138,7 @@
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul>|
 | Includes | |
 | Excludes | Adding habit event to habit history |
-| Notes | Satisfies US 02.01.01, US 02.02.01, and US 02.03.01|
+| Notes | Satisfies US 02.01.01|
 | Open Issues | |
 
 [Back to Top ↑](#use-cases)
@@ -177,7 +177,7 @@
 | Constraints | <ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li><li>User owns habit event</li></ul> |
 | Includes | |
 | Excludes | |
-| Notes | Satisfies US 02.05.01 |
+| Notes | Satisfies US 02.02.01 US 02.03.01, and US 02.05.01 |
 | Open Issues | |
 
 [Back to Top ↑](#use-cases)
