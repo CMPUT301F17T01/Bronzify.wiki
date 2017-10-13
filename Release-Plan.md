@@ -1,25 +1,28 @@
 # Release Plan
 
+Where to put follow
+
 ## Use Cases For Project Part 4
 
-* AddNewHabitType
-* ViewHabit
-* EditHabit
-* DeleteHabit
-* AddNewHabitEvent
-* ViewHabitEvent
-* EditHabitEvent
-* DeleteHabitEvent
-* HabitHistory
+* AddNewHabitType (UC 01.01.01)
+* ViewHabit (UC 01.02.01)
+* EditHabit (UC 01.02.02)
+* DeleteHabit (UC 01.02.03)
+* ??? LogHabitEvent (UC 0.0.0)
+* ViewHabitEvent (UC 02.02.01)
+* EditHabitEvent (UC 02.02.02)
+* DeleteHabitEvent (UC 02.02.03)
+* HabitHistory (UC 03.01.01)
 
 ## Use Cases For Project Part 5
 
-* FilteringHabitHistory
-* FilteringHabitHistoryComment
-* AttachMap
-* MapView
-* MapViewFilter
-* OfflineUpdate
+* FilteringHabitHistory (UC 03.02.01)
+* AttachMap (UC 05.01.01)
+* MapView (UC 05.02.01)
+* MapViewFilter (UC 05.02.02)
+* OfflineUpdate (UC 06.01.01)
+* ViewProfile (UC 07.01.01)
+* EditProfile (UC 07.02.01)
 
 ***
 
