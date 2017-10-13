@@ -336,13 +336,13 @@
 | Use Case Name | OfflineUpdate |
 | --- | --- |
 | Participating Actors | User |
-| Goal | If user has made changes while offline, local changes are sent to the server when connectivity is regained |
+| Goal | User can make changes offline |
 | Trigger | User goes online and local changes have been made |
 | Preconditions | Changes have been stored locally |
 | Postconditions | Server is updated according to local changes |
-| Basic Flow | <ol><li>User makes changes while offline</li><li>User comes online</li><li>Server is updated according to local changes</li></ol> |
+| Basic Flow | <ol><li> User is offline</li><li>User makes changes</li><li>User is notified their changes will be saved locally</li></ol> |
 | Exceptions |  |
-| Qualities | System feels responsive and reacts quickly, user is notified that updates have been applied |
+| Qualities | System feels responsive and reacts quickly, Server is updated with local changes upon connection |
 | Constraints |  |
 | Includes | |
 | Excludes | |
