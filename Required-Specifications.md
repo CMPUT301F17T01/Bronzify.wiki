@@ -21,6 +21,8 @@
 |[MapView](#mapview)| UC 05.02.01| US 06.02.01|
 |[MapViewFilter](#mapviewfilter)|UC 05.02.02| US 06.03.01|
 |[OfflineUpdate](#offlineupdate)|UC 06.01.01| US 07.01.01|
+|[ViewProfile](#viewprofile)|UC 07.01.01| Wow Factor|
+|[EditProfile](#editprofile)|UC 07.02.01| Wow Factor|
 
 # AddNewHabitType
 
@@ -348,6 +350,41 @@
 | Notes | Satisfies US 07.01.01 |
 | Open Issues | |
 
+# ViewProfile
+
+| Use Case Name | ViewProfile |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Display profile details |
+| Trigger | User select profile tile in sidebar|
+| Preconditions | Viewing the sidebar |
+| Postconditions | Display user profile |
+| Basic Flow | <ol><li>User select profile tile</li><li>System displays profile page</li></ol> |
+| Exceptions |  |
+| Qualities | |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes |  |
+| Open Issues | |
+
+# EditProfile
+
+| Use Case Name | EditProfile |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Edit profile details |
+| Trigger | Select edit button in profile |
+| Preconditions | Viewing Profile  |
+| Postconditions | Viewing Profile with updated information |
+| Basic Flow | <ol><li>User selects edit button</li><li>System displays edit profile page</li><li>User edits desired fields</li><li>User confirms changes</li><li>User profile is updated</li></ol>  |
+| Exceptions | <ul><li> User provides a comment longer than 20 characters or provides an image larger than 65,536 bytes</li></ul> |
+| Qualities |  |
+| Constraints |<ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul> |
+| Includes | |
+| Excludes | |
+| Notes | |
+| Open Issues | |
 
 
 
