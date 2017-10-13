@@ -13,7 +13,7 @@
 |[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.05.01|
 |[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
 |[HabitHistory](#habithistory)| UC 03.01.01| US 04.01.01|
-|[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 and UC 03.02.02 |
+|[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 and US 03.02.02 |
 |[FollowNewUserRequest](#follownewuserrequest)| UC 04.01.01| US 05.01.01|
 |[RespondToFollowRequest](#respondtofollowrequest)| UC 04.02.01| US 05.02.01|
 |[ViewFeedHabits](#viewfeedhabits)| UC 04.03.01| US 05.03.01|
