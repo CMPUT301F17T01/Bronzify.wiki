@@ -9,3 +9,6 @@
 
 # Storyboard
 ![General Storyboard](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/UI_Mockup.png)
+
+## Habit and Habit Events
+![Habit](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/HabitStoryboardDetailed.png)
