@@ -1,5 +1,4 @@
 # TODO (REMOVE WHEN COMPLETED)
-* Missing "follow" cases
 * Dates for Project Part 5
 ***
 
