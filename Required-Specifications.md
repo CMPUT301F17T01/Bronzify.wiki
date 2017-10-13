@@ -1,4 +1,5 @@
 # Use Cases
+
 ##### _Note: Not final_
 
 |Use Case|Use Case Number|User Stories Satisfies|
@@ -42,6 +43,8 @@
 | Notes | Satisfies US 01.01.01, US 01.02.01 and US 01.06.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # ViewHabit
 
 | Use Case Name | ViewHabit |
@@ -60,6 +63,7 @@
 | Notes | Satisfies US 01.03.01 and US 01.08.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
 
 # EditHabit
 
@@ -79,6 +83,8 @@
 | Notes | Satisfies US 01.02.01, US 01.04.01 and US 01.06.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # DeleteHabit
 
 | Use Case Name | DeleteHabit |
@@ -96,6 +102,8 @@
 | Excludes | |
 | Notes | Satisfies US 01.05.01 |
 | Open Issues | |
+
+[Back to Top ↑](#use-cases)
 
 # ViewPriorityHabits
 
@@ -115,6 +123,8 @@
 | Notes | Satisfies US 01.07.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # LogHabitEvent
 
 | Use Case Name | LogHabitEvent |
@@ -132,6 +142,8 @@
 | Excludes | Adding habit event to habit history |
 | Notes | Satisfies US 02.01.01, US 02.02.01, and US 02.03.01|
 | Open Issues | |
+
+[Back to Top ↑](#use-cases)
 
 # ViewHabitEvent
 
@@ -151,6 +163,8 @@
 | Notes | Satisfies US 02.04.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # EditHabitEvent
 
 | Use Case Name | EditHabitEvent |
@@ -167,6 +181,8 @@
 | Excludes | |
 | Notes | Satisfies US 02.05.01 |
 | Open Issues | |
+
+[Back to Top ↑](#use-cases)
 
 # DeleteHabitEvent
 
@@ -186,6 +202,8 @@
 | Notes | Satisfies US 02.06.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # HabitHistory
 
 | Use Case name | HabitHistory |
@@ -203,6 +221,8 @@
 | Excludes |  |
 | Notes | Satisfies US 04.01.01 |
 | Open Issues |  |
+
+[Back to Top ↑](#use-cases)
 
 # FilteringHabitHistory
 
@@ -222,6 +242,7 @@
 | Notes | Satisfies US 04.02.01 and US 04.03.01|
 | Open Issues |  |
 
+[Back to Top ↑](#use-cases)
 
 # FollowNewUserRequest
 
@@ -241,6 +262,8 @@
 | Notes | Satisfies US 05.01.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # RespondToFollowRequest
 
 | Use Case Name | RespondToFollowRequest |
@@ -258,6 +281,8 @@
 | Excludes | |
 | Notes | Satisfies US 05.02.01 |
 | Open Issues | |
+
+[Back to Top ↑](#use-cases)
 
 # ViewFeedHabits
 
@@ -277,6 +302,8 @@
 | Notes | Satisfies US 05.03.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # HabitEventMap
 
 | Use Case name | AttachMap |
@@ -294,6 +321,8 @@
 | Excludes |  |
 | Notes | Satisfies US 06.01.01 and US 06.04.01 |
 | Open Issues |  |
+
+[Back to Top ↑](#use-cases)
 
 # MyMapView
 
@@ -313,6 +342,8 @@
 | Notes | Satisfies US 06.02.01 |
 | Open Issues |  |
 
+[Back to Top ↑](#use-cases)
+
 # MapViewFilter
 
 | Use Case name | MapView |
@@ -331,6 +362,7 @@
 | Notes | Satisfies US 06.03.01 |
 | Open Issues |  |
 
+[Back to Top ↑](#use-cases)
 
 # OfflineUpdate
 
@@ -350,6 +382,8 @@
 | Notes | Satisfies US 07.01.01 |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # ViewProfile
 
 | Use Case Name | ViewProfile |
@@ -367,6 +401,8 @@
 | Excludes | |
 | Notes |  |
 | Open Issues | |
+
+[Back to Top ↑](#use-cases)
 
 # EditProfile
 
@@ -386,6 +422,6 @@
 | Notes | |
 | Open Issues | |
 
-
+[Back to Top ↑](#use-cases)
 
 
