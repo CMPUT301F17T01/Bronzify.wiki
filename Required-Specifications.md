@@ -1,8 +1,5 @@
 # TODO (REMOVE WHEN COMPLETE)
 * Maybe add a description for each use case
-* Fix consistancy
-    * Some use cases have "Exceptions" some don't
-    * Other small details
 * Add login/register/logout use case (Maybe satisfies US 03.01.01)
 ***
 
