@@ -54,7 +54,7 @@ Note: All completion dates are approximates and should be used as guidelines.
 
 ## Project Part 5 Breakdown (Dec. 4)
 
-### Complete by: Week of 
+### Complete by: Week of Nov. 24 - Nov. 27
 * FilteringHabitHistory (UC 03.02.01)
     * Assigned To: TBD
 * AttachMap (UC 05.01.01)
@@ -64,7 +64,7 @@ Note: All completion dates are approximates and should be used as guidelines.
 * MapViewFilter (UC 05.02.02)
     * Assigned To: TBD
 
-### Complete by: Week of
+### Complete by: Week of Nov. 28 - Nov. 30
 * FollowNewUserRequest (UC 04.01.01)
     * Assigned To: TBD
 * RespondToFollowRequest (UC 04.02.01)
@@ -76,12 +76,11 @@ Note: All completion dates are approximates and should be used as guidelines.
 
 ### Wow Factors:
 
-### Complete by: Week of 
+### Complete by: Week of Nov. 30 - Dec. 3
 * ViewProfile (UC 07.01.01)
 * EditProfile (UC 07.02.01)
-* ...
 
-### Complete by: Week of
+### Complete by: Week of Dec. 3 - Dec. 4
 * More wow factors
 
 ### Polish:
