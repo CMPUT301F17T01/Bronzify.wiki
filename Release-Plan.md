@@ -1,11 +1,6 @@
 # TODO (REMOVE WHEN COMPLETED)
 * Missing "follow" cases
-* Fix LogHabitEvent
 * Dates for Project Part 5
-* Login screen
-* Wow Factors
-* Optional: Breakdown for Project Part 3
-
 ***
 
 # Release Plan
@@ -19,6 +14,12 @@ Note: All completion dates are approximates and should be used as guidelines.
 ***
 
 ## Project Part 4 Breakdown (Nov. 23)
+
+### Complete by: Oct. 16 - Oct. 22
+* CreateProfile	(UC 07.01.01)
+    * Assigned To: TBD
+* Login (UC 07.02.01)
+    * Assigned To: TBD
 
 ### Complete by: Oct. 23 - Oct. 29
 * AddNewHabitType (UC 01.01.01)
@@ -43,7 +44,7 @@ Note: All completion dates are approximates and should be used as guidelines.
 ### Complete by: Week of Nov. 13 - Nov. 20
 * HabitHistory (UC 03.01.01)
     * Assigned To: TBD
-* LogHabitEvent (UC 0.0.0)
+* LogHabitEvent (UC 02.01.01)
     * Assigned To: TBD
 
 ### Polish: Nov. 20 - Nov. 23
@@ -64,7 +65,13 @@ Note: All completion dates are approximates and should be used as guidelines.
 * MapViewFilter (UC 05.02.02)
     * Assigned To: TBD
 
-### Complete by: Week of 
+### Complete by: Week of
+* FollowNewUserRequest (UC 04.01.01)
+    * Assigned To: TBD
+* RespondToFollowRequest (UC 04.02.01)
+    * Assigned To: TBD
+* ViewFeedHabits (UC 04.03.01)
+    * Assigned To: TBD
 * OfflineUpdate (UC 06.01.01)
     * Assigned To: TBD
 
