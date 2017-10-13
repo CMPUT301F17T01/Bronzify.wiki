@@ -1,6 +1,6 @@
 # TODO (REMOVE WHEN COMPLETE)
 * Maybe add a description for each use case
-* Add login/register/logout use case (Maybe satisfies US 03.01.01)
+
 ***
 
 # Use Cases
