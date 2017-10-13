@@ -1,8 +1,3 @@
-# TODO (REMOVE WHEN COMPLETE)
-* Maybe add a description for each use case
-
-***
-
 # Use Cases
 
 |Use Case|Use Case Number|User Stories Satisfies|
@@ -33,8 +28,9 @@
 |[OfflineUpdate](#offlineupdate)|UC 06.01.01| US 07.01.01|
 |**Others**|||
 |[CreateProfile](#createprofile)|UC 07.01.01| US 03.01.01|
-|[ViewProfile](#viewprofile)|UC 07.02.01||
-|[EditProfile](#editprofile)|UC 07.03.01||
+|[Login](#login)|UC 07.02.01| US 03.01.01|
+|[ViewProfile](#viewprofile)|UC 07.03.01||
+|[EditProfile](#editprofile)|UC 07.04.01||
 
 # AddNewHabitType
 
@@ -407,6 +403,26 @@
 | Postconditions | New account created |
 | Basic Flow | <ol><li>User fills out required fields</li><li>User selects create button</li></ol> |
 | Exceptions | Account already exists |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 03.01.01 |
+| Open Issues | |
+
+[Back to Top ↑](#use-cases)
+
+# Login
+
+| Use Case Name | Login |
+| --- | --- |
+| Participating Actors | User |
+| Goal | User logs in profile |
+| Trigger | User selects login button |
+| Preconditions | Not currently logged into an account |
+| Postconditions | User is logged in |
+| Basic Flow | <ol><li>User fills in required fields</li><li>User selects login button</li></ol> |
+| Exceptions | User is already logged in |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints |  |
 | Includes | |
