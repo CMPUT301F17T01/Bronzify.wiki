@@ -5,10 +5,10 @@
 ***
 
 # Mockup
-
-
-# Storyboard
 ![General Storyboard](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/UI_Mockup.png)
 
+# Storyboard
 ## Habit and Habit Events
 ![Habit](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/HabitStoryboardDetailed.png)
+## Habit Sharing
+![Feed](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/FeedStoryboardDetailed.png)
