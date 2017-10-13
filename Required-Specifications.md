@@ -1,29 +1,34 @@
 # Use Cases
 
 |Use Case|Use Case Number|User Stories Satisfies|
-|---|---|----|
-|Habit|||
-|---|---|---
+|---|---|---|
+|**Habits**|||
 |[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and US 01.06.01|
 |[ViewHabit](#viewhabit)|UC 01.02.01|US 01.03.01 and US 01.08.01|
 |[EditHabit](#edithabit)|UC 01.02.02|US 01.02.01, US 01.04.01 and US 01.06.01|
 |[DeleteHabit](#deletehabit)|UC 01.02.03|US 01.05.01|
 |[ViewPriorityHabits](#viewpriorityhabits)|UC 01.03.01|US 01.07.01|
+|**Habit Events**|||
 |[LogHabitEvent](#loghabitevent)|UC 02.01.01|US 02.01.01|
 |[ViewHabitEvent](#viewhabitevent)|UC 02.02.01| US 02.04.01|
 |[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.02.01, US 02.03.01, US 02.05.01, and US 02.07.01|
 |[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
+|**Habit History**|||
 |[HabitHistory](#habithistory)| UC 03.01.01| US 04.01.01|
 |[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 and US 03.02.02 |
+|**Habit Following and Sharing**|||
 |[FollowNewUserRequest](#follownewuserrequest)| UC 04.01.01| US 05.01.01|
 |[RespondToFollowRequest](#respondtofollowrequest)| UC 04.02.01| US 05.02.01|
 |[ViewFeedHabits](#viewfeedhabits)| UC 04.03.01| US 05.03.01|
+|**Geolocation and Maps**|||
 |[AttachMap](#attachmap)| UC 05.01.01| US 06.01.01 and US 06.04.01|
 |[MapView](#mapview)| UC 05.02.01| US 06.02.01|
 |[MapViewFilter](#mapviewfilter)|UC 05.02.02| US 06.03.01|
+|**Offline**|||
 |[OfflineUpdate](#offlineupdate)|UC 06.01.01| US 07.01.01|
-|[ViewProfile](#viewprofile)|UC 07.01.01| Wow Factor|
-|[EditProfile](#editprofile)|UC 07.02.01| Wow Factor|
+|**Other**|||
+|[ViewProfile](#viewprofile)|UC 07.01.01||
+|[EditProfile](#editprofile)|UC 07.02.01||
 
 # AddNewHabitType
 
