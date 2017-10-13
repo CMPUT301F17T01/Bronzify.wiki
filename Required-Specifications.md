@@ -2,6 +2,8 @@
 
 |Use Case|Use Case Number|User Stories Satisfies|
 |---|---|----|
+|Habit|||
+|---|---|---
 |[AddNewHabitType](#addnewhabittype)|UC 01.01.01 | US 01.01.01, US 01.02.01, and US 01.06.01|
 |[ViewHabit](#viewhabit)|UC 01.02.01|US 01.03.01 and US 01.08.01|
 |[EditHabit](#edithabit)|UC 01.02.02|US 01.02.01, US 01.04.01 and US 01.06.01|
