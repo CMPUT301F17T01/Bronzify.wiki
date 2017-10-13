@@ -16,7 +16,7 @@
 |[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 |
 |[FilteringHabitHistoryComment](#filterhistorycomment)| UC 03.02.02| US 04.03.01 |
 |[FollowNewUserRequest](#follownewuserrequest)| UC 04.01.01| US 05.01.01|
-|[AcceptNewUserRequest](#acceptnewuserrequest)| UC 04.02.01| US 05.02.01|
+|[RespondToFollowRequest](#respondtofollowrequest)| UC 04.02.01| US 05.02.01|
 |[ViewFriendsHabits](#viewfriendshabits)| UC 04.03.01| US 05.03.01|
 |[AttachMap](#attachmap)| UC 05.01.01| US 06.01.01 and US 06.04.01|
 |[MapView](#mapview)| UC 05.02.01| US 06.02.01|
@@ -228,10 +228,10 @@
 | --- | --- |
 | Participating Actors | User, FollowedUser |
 | Goal | User follows another user based on their userID |
-| Trigger | The User chooses the 'add friend' button |
+| Trigger | The User chooses the 'follow user' button |
 | Preconditions | <ul><li>The User is not already following the FollowedUser</li><li>User can access sidebar</li><ul> |
 | Postconditions | On success, the FollowedUser will now have a request from User  |
-| Basic Flow |<ol><li>User selects 'add friend'</li><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
+| Basic Flow |<ol><li>User selects 'follow user'</li><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
 | Exceptions | If there is no matching user |
 | Qualities | |
 | Constraints | |
@@ -240,17 +240,17 @@
 | Notes | Satisfies US 05.01.01 |
 | Open Issues | |
 
-# AcceptNewUserRequest
+# RespondToFollowRequest
 
-| Use Case Name | AcceptNewUserRequest |
+| Use Case Name | RespondToFollowRequest |
 | --- | --- |
-| Participating Actors | User, RequestFromUser |
-| Goal | User accepts another user based on their userID |
-| Trigger | The User accepts the friend request |
-| Preconditions | The User is not already following the FollowedUser |
-| Postconditions | On success, the FollowedUser will now have a request from User  |
-| Basic Flow | <ol><li>System prompts the User to enter in a ID of the user they would like to follow</li><li>The User enters a text input for the unique ID</li><li>The System will search for the user to ensure that the ID is of a valid user</li> <li>The System will send a request from the User</li></ol> |
-| Exceptions |If there is no matching user, if the user declines |
+| Participating Actors | User, RequestingUser |
+| Goal | User resolves follow request |
+| Trigger | The User resolves the follow request from profile |
+| Preconditions | User is viewing their profile |
+| Postconditions | On success, Requesting User will be following the user  |
+| Basic Flow | <ol><li>User sees follow request on profile page</li><li>User resolves follow request</li> <li>Follow request is approved or denied</li><li>Follow request is removed</li></ol> |
+| Exceptions | |
 | Qualities | |
 | Constraints | |
 | Includes | |
