@@ -340,7 +340,7 @@
 | Trigger | User goes online and local changes have been made |
 | Preconditions | Changes have been stored locally |
 | Postconditions | Server is updated according to local changes |
-| Basic Flow | <ol><li> User is offline</li><li>User makes changes</li><li>User is notified their changes will be saved locally</li></ol> |
+| Basic Flow | <ol><li>User makes changes</li><li>User is notified their changes will be saved locally</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly, Server is updated with local changes upon connection |
 | Constraints |  |
