@@ -32,8 +32,9 @@
 |**Offline**|||
 |[OfflineUpdate](#offlineupdate)|UC 06.01.01| US 07.01.01|
 |**Others**|||
-|[ViewProfile](#viewprofile)|UC 07.01.01||
-|[EditProfile](#editprofile)|UC 07.02.01||
+|[CreateProfile](#createprofile)|UC 07.01.01| US 03.01.01|
+|[ViewProfile](#viewprofile)|UC 07.02.01||
+|[EditProfile](#editprofile)|UC 07.03.01||
 
 # AddNewHabitType
 
@@ -391,6 +392,26 @@
 | Includes | |
 | Excludes | |
 | Notes | Satisfies US 07.01.01 |
+| Open Issues | |
+
+[Back to Top ↑](#use-cases)
+
+# CreateProfile
+
+| Use Case Name | CreateProfile |
+| --- | --- |
+| Participating Actors | User |
+| Goal | Create profile |
+| Trigger | User selects new account button |
+| Preconditions | Not currently logged into an account |
+| Postconditions | New account created |
+| Basic Flow | <ol><li>User fills out required fields</li><li>User selects create button</li></ol> |
+| Exceptions | Account already exists |
+| Qualities | System feels responsive and reacts quickly |
+| Constraints |  |
+| Includes | |
+| Excludes | |
+| Notes | Satisfies US 03.01.01 |
 | Open Issues | |
 
 [Back to Top ↑](#use-cases)
