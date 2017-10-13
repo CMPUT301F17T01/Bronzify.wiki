@@ -13,11 +13,10 @@
 |[EditHabitEvent](#edithabitevent)|UC 02.02.02| US 02.05.01|
 |[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
 |[HabitHistory](#habithistory)| UC 03.01.01| US 04.01.01|
-|[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 |
-|[FilteringHabitHistoryComment](#filterhistorycomment)| UC 03.02.02| US 04.03.01 |
+|[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 and UC 03.02.02 |
 |[FollowNewUserRequest](#follownewuserrequest)| UC 04.01.01| US 05.01.01|
 |[RespondToFollowRequest](#respondtofollowrequest)| UC 04.02.01| US 05.02.01|
-|[ViewFriendsHabits](#viewfriendshabits)| UC 04.03.01| US 05.03.01|
+|[ViewFeedHabits](#viewfeedhabits)| UC 04.03.01| US 05.03.01|
 |[AttachMap](#attachmap)| UC 05.01.01| US 06.01.01 and US 06.04.01|
 |[MapView](#mapview)| UC 05.02.01| US 06.02.01|
 |[MapViewFilter](#mapviewfilter)|UC 05.02.02| US 06.03.01|
