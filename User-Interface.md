@@ -14,3 +14,5 @@
 ![Feed](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/FeedStoryboardDetailed.png)
 ## Habit Event History
 ![History](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/HistoryStoryboardDetailed.png)
+## Follow New User
+![Follow](https://github.com/CMPUT301F17T01/Bronzify/blob/master/UI/UI_Mockups/FollowStoryboardDetailed.png)
