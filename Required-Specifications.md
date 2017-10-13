@@ -1,3 +1,11 @@
+# TODO (REMOVE WHEN COMPLETE)
+* Maybe add a description for each use case
+* Fix consistancy
+    * Some use cases have "Exceptions" some don't
+    * Other small details
+* Add login/register/logout use case (Maybe satisfies US 03.01.01)
+***
+
 # Use Cases
 
 |Use Case|Use Case Number|User Stories Satisfies|
@@ -15,7 +23,7 @@
 |[DeleteHabitEvent](#deletehabitevent)|UC 02.02.03| US 02.06.01|
 |**Habit History**|||
 |[HabitHistory](#habithistory)| UC 03.01.01| US 04.01.01|
-|[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 and US 03.02.02 |
+|[FilteringHabitHistory](#filteringhabithistory)| UC 03.02.01| US 04.02.01 and US 04.03.01 |
 |**Habit Following and Sharing**|||
 |[FollowNewUserRequest](#follownewuserrequest)| UC 04.01.01| US 05.01.01|
 |[RespondToFollowRequest](#respondtofollowrequest)| UC 04.02.01| US 05.02.01|
@@ -26,7 +34,7 @@
 |[MapViewFilter](#mapviewfilter)|UC 05.02.02| US 06.03.01|
 |**Offline**|||
 |[OfflineUpdate](#offlineupdate)|UC 06.01.01| US 07.01.01|
-|**Other**|||
+|**Others**|||
 |[ViewProfile](#viewprofile)|UC 07.01.01||
 |[EditProfile](#editprofile)|UC 07.02.01||
 
