@@ -12,3 +12,5 @@
 ![Habit](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/HabitStoryboardDetailed.png)
 ## Habit Sharing
 ![Feed](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/FeedStoryboardDetailed.png)
+## Habit Event History
+![History](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/UI/UI_Mockups/HistoryStoryboardDetailed.png)
