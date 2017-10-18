@@ -1,6 +1,6 @@
 + [Home](https://github.com/CMPUT301F17T01/Bronzify/wiki)
 + [Release Plan](https://github.com/CMPUT301F17T01/Bronzify/wiki/Release-Plan)
-+ [Required Specification](https://github.com/CMPUT301F17T01/Bronzify/wiki/Required-Specifications)
++ [Requirements Specification](https://github.com/CMPUT301F17T01/Bronzify/wiki/Requirements-Specification)
 + [User Interface](https://github.com/CMPUT301F17T01/Bronzify/wiki/User-Interface)
 + [Glossary](https://github.com/CMPUT301F17T01/Bronzify/wiki/Glossary-and-References)
 + [About The Team](https://github.com/CMPUT301F17T01/Bronzify/wiki/About-the-Team)
