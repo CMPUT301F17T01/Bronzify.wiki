@@ -1,7 +1,7 @@
 # Glossary
 
 **Habit Type**
-- Also known casually as a Habit. Habit types have habit events that occur on set times
+- Habit types have habit events that occur on set times
 
 **Habit Event**
 - Individual, dated instances of a habit type
