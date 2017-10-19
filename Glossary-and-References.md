@@ -12,6 +12,12 @@
 **Activity**
 - Android Activity screen, describes a new 'page' within the app
 
+**Unit Test**
+- Simple functionality test that will be run often on the development machine; should be fast and simple
+
+**Instrumented Test**
+- More specific use case or scenario test that runs on the android machine; can be more complicated
+
 # Conventions
 
 **Camel Case**
