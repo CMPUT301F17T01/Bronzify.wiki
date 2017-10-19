@@ -31,7 +31,10 @@
 - Constants (all caps)
 - Layout files
 
-**Branch Naming**
+**Dashed Lowercase**
+- Branch names
+
+**Branch Conventions**
 - Master is the parent branch
 - Development is the main branch for applying work to
 - Master may only be changed via merges with development
