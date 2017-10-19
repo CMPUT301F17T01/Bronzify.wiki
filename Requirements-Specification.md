@@ -341,7 +341,7 @@
 | Trigger |  User selects My Map from the sidebar|
 | Preconditions | Valid Location Services, Viewing the sidebar |
 | Postconditions | User is viewing a map showing nearby habit events |
-| Basic Flow | <ol><li>User selects My Map from the sidebar/li><li>User selects My Map from the sidebar/li></ol> |
+| Basic Flow | <ol><li>User selects My Map from the sidebar</li><li>User selects My Map from the sidebar</li></ol> |
 | Exceptions |  |
 | Qualities | System feels responsive and reacts quickly |
 | Constraints |  |
