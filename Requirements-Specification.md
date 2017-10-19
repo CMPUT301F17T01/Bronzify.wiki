@@ -22,7 +22,7 @@
 |[ViewFeedHabits](#viewfeedhabits)| UC 04.03.01| US 05.03.01|
 |**Geolocation and Maps**|||
 |[AttachMap](#attachmap)| UC 05.01.01| US 06.01.01 and US 06.04.01|
-|[MapView](#mapview)| UC 05.02.01| US 06.02.01|
+|[MyMapView](#mymapview)| UC 05.02.01| US 06.02.01|
 |[MapViewFilter](#mapviewfilter)|UC 05.02.02| US 06.03.01|
 |**Offline**|||
 |[OfflineUpdate](#offlineupdate)|UC 06.01.01| US 07.01.01|
