@@ -12,6 +12,21 @@
 **Activity**
 - Android Activity screen, describes a new 'page' within the app
 
+# Conventions
+
+**Camel Case**
+- Attributes
+- Methods
+- Classes (with first letter capitalised)
+- Resources (images etc.)
+- App manifest
+
+**Underscore**
+- Constants (all caps)
+- Layout files
+
+**Branch Naming**
+- [Reference](http://nvie.com/posts/a-successful-git-branching-model/)
 
 # References
 
