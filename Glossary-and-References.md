@@ -26,7 +26,12 @@
 - Layout files
 
 **Branch Naming**
-- [Reference](http://nvie.com/posts/a-successful-git-branching-model/)
+- Master is the parent branch
+- Development is the main branch for applying work to
+- Master may only be changed via merges with development
+- Work is not done on development, but instead merged with working branches
+- Branches off of development are working branches, named after their purpose
+* Summary: There are three main streams: master, development, and working branches. Development changes according to working branches that merge with it, and master may only change on major versions when development is considered to be fully functional. Hotfixes may be applied directly to development. Nothing may be applied directly to master.
 
 # References
 
