@@ -18,6 +18,9 @@
 **Instrumented Test**
 - More specific use case or scenario test that runs on the android machine; can be more complicated
 
+**Fragment**
+- A fragment is a class that represents a behaviour or portion of the User Interface within an Activity
+
 # Conventions
 
 **Camel Case**
