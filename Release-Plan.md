@@ -98,13 +98,13 @@ Note: All completion dates are approximates and should be used as guidelines.
 * Have everyone edit TestFile.txt
 * Send professor an email with the GitHub link
 
-## Project Part 2: Friday, Oct. 13
+## Project Part 2: Friday, Oct. 13 (Done)
 * **Requirements Specification**: Describe, using detailed textual use cases, the tasks for using the application
 * **User Interface Mockup and Storyboard**: Diagram the layout of your main user interface and major dialogues, with comments describing the important elements
 * **Release Planning**: Plan the major use cases and user stories that need to be done for Project Part 4
 * **Glossary and Information Sources**: Define any special terminology in the application domain
 
-## Project Part 3: Monday, Oct. 23 
+## Project Part 3: Monday, Oct. 23 (Done)
 * **Addressing Feedback**: Address any TA feedback on the previous project part.
 * **Object-Oriented Analysis and Design**:
     * Document your initial object-oriented analysis
@@ -114,7 +114,7 @@ Note: All completion dates are approximates and should be used as guidelines.
     * Diagrams must be embedded as images in your team wiki
 * **Unit Testing**: Write runnable unit tests for your model classes
 
-## Project Part 4: Thursday, Nov. 23
+## Project Part 4: Thursday, Nov. 13
 * **Minimal Viable Product**:
 * **Addressing Feedback**
 * **Code Base of Prototype**
