@@ -3,11 +3,6 @@ Note: All completion dates are approximates and should be used as guidelines.
 
 ***
 
-## Project Part 3 Breakdown (Oct. 23)
-* Not required planning for Project Part 2, but good to have
-
-***
-
 ## Project Part 4 Breakdown (Nov. 23)
 
 ### Complete by: Oct. 16 - Oct. 22
@@ -15,20 +10,16 @@ Note: All completion dates are approximates and should be used as guidelines.
     * Assigned To: TBD
 * Login (UC 07.02.01)
     * Assigned To: TBD
-
-### Complete by: Oct. 23 - Oct. 29
 * AddNewHabitType (UC 01.01.01)
     * Assigned To: TBD
 * ViewHabit (UC 01.02.01)
     * Assigned To: TBD
 
-### Complete by: Week of Oct. 30 - Nov. 5
+### Complete by: Oct. 23 - Oct. 29
 * EditHabit (UC 01.02.02)
     * Assigned To: TBD
 * DeleteHabit (UC 01.02.03)
     * Assigned To: TBD
-
-### Complete by: Week of Nov. 6 - Nov. 12
 * ViewHabitEvent (UC 02.02.01)
     * Assigned To: TBD
 * EditHabitEvent (UC 02.02.02)
@@ -36,17 +27,23 @@ Note: All completion dates are approximates and should be used as guidelines.
 * DeleteHabitEvent (UC 02.02.03)
     * Assigned To: TBD
 
-### Complete by: Week of Nov. 13 - Nov. 20
+### Complete by: Week of Oct. 30 - Nov. 5
 * HabitHistory (UC 03.01.01)
     * Assigned To: TBD
 * LogHabitEvent (UC 02.01.01)
     * Assigned To: TBD
 
-### Polish: Nov. 20 - Nov. 23
+
+### Complete by: Week of Nov. 6 - Nov. 12
 * Remove as many bugs as possible
 * Make sure the base application works
 
 ***
+
+### Complete by: Week of Nov. 13 - Nov. 20
+
+### Complete by: Nov. 20 - Nov. 23
+
 
 ## Project Part 5 Breakdown (Dec. 4)
 
