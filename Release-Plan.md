@@ -7,31 +7,31 @@ Note: All completion dates are approximates and should be used as guidelines.
 
 ### Complete by: Oct. 16 - Oct. 22
 * CreateProfile	(UC 07.01.01)
-    * Assigned To: TBD
+    * Assigned To: Kevin
 * Login (UC 07.02.01)
-    * Assigned To: TBD
+    * Assigned To: Kevin
 * AddNewHabitType (UC 01.01.01)
-    * Assigned To: TBD
+    * Assigned To: Ken
 * ViewHabit (UC 01.02.01)
-    * Assigned To: TBD
+    * Assigned To: Ken/Jacob/Noah
 
 ### Complete by: Oct. 23 - Oct. 29
 * EditHabit (UC 01.02.02)
-    * Assigned To: TBD
+    * Assigned To: Ken
 * DeleteHabit (UC 01.02.03)
-    * Assigned To: TBD
+    * Assigned To: Ken
 * ViewHabitEvent (UC 02.02.01)
-    * Assigned To: TBD
+    * Assigned To: Jacob/Noah
 * EditHabitEvent (UC 02.02.02)
-    * Assigned To: TBD
+    * Assigned To: Jacob/Noah
 * DeleteHabitEvent (UC 02.02.03)
-    * Assigned To: TBD
+    * Assigned To: Jacob/Noah
 
 ### Complete by: Week of Oct. 30 - Nov. 5
 * HabitHistory (UC 03.01.01)
-    * Assigned To: TBD
+    * Assigned To: Noah
 * LogHabitEvent (UC 02.01.01)
-    * Assigned To: TBD
+    * Assigned To: Noah
 
 
 ### Complete by: Week of Nov. 6 - Nov. 12
@@ -39,11 +39,6 @@ Note: All completion dates are approximates and should be used as guidelines.
 * Make sure the base application works
 
 ***
-
-### Complete by: Week of Nov. 13 - Nov. 20
-
-### Complete by: Nov. 20 - Nov. 23
-
 
 ## Project Part 5 Breakdown (Dec. 4)
 
