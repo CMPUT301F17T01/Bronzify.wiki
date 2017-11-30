@@ -32,9 +32,9 @@
 |[ViewProfile](#viewprofile)|UC 07.03.01||
 |[EditProfile](#editprofile)|UC 07.04.01||
 |**Wow Factor: Leaderboards**|||
-|[ViewLeaderboard](#viewLeaderboard)|UC 08.01.01| US XX.XX.XX|
-|[SearchLeaderboard](#searchLeaderboard)|UC 08.02.01|US XX.XX.XX|
-|[FilterLeaderboard](#filterLeaderboard)|UC 08.03.01|US XX.XX.XX|
+|[ViewLeaderboard](#viewleaderboard)|UC 08.01.01| US XX.XX.XX|
+|[SearchLeaderboard](#searchleaderboard)|UC 08.02.01|US XX.XX.XX|
+|[FilterLeaderboard](#filterleaderboard)|UC 08.03.01|US XX.XX.XX|
 
 # AddNewHabitType
 
@@ -469,24 +469,6 @@
 | Exceptions | <ul><li> User provides a comment longer than 20 characters or provides an image larger than 65,536 bytes</li></ul> |
 | Qualities |  |
 | Constraints |<ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul> |
-| Includes | |
-| Excludes | |
-| Notes | |
-| Open Issues | |
-
-#viewLeaderboard
-
-| Use Case Name | viewLeaderboard|
-| --- | --- |
-| Participating Actors | User |
-| Goal | Check the leaderboard|
-| Trigger | Select leaderboard in sidebar |
-| Preconditions | Viewing sidebar|
-| Postconditions | Viewing Leaderboard |
-| Basic Flow | <ol><li>User select leaderboard on sidebar </li><li>System displays leaderboard</li><li> User can scroll through the leaderboard, viewing the rankings</li><li></li><li>User profile is updated</li></ol>  |
-| Exceptions | <ul><li> Possibly if user is offline, leaderboard data may be unavailable</li></ul> |
-| Qualities |  |
-| Constraints | |
 | Includes | |
 | Excludes | |
 | Notes | |
