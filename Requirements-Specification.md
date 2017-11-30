@@ -492,7 +492,7 @@
 | Notes | |
 | Open Issues | |
 
-#viewLeaderboard
+# viewLeaderboard
 
 | Use Case Name | viewLeaderboard|
 | --- | --- |
@@ -510,7 +510,7 @@
 | Notes | |
 | Open Issues | |
 
-#searchLeaderboard
+# searchLeaderboard
 
 | Use Case Name | searchLeaderboard|
 | --- | --- |
@@ -528,7 +528,7 @@
 | Notes | |
 | Open Issues | |
 
-#filterLeaderboard
+# filterLeaderboard
 
 | Use Case Name | searchLeaderboard|
 | --- | --- |
