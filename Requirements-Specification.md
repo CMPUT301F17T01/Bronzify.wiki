@@ -474,6 +474,8 @@
 | Notes | |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # viewLeaderboard
 
 | Use Case Name | viewLeaderboard|
@@ -492,6 +494,8 @@
 | Notes | |
 | Open Issues | |
 
+[Back to Top ↑](#use-cases)
+
 # searchLeaderboard
 
 | Use Case Name | searchLeaderboard|
@@ -509,6 +513,8 @@
 | Excludes | |
 | Notes | |
 | Open Issues | |
+
+[Back to Top ↑](#use-cases)
 
 # filterLeaderboard
 
