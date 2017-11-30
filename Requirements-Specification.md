@@ -31,6 +31,12 @@
 |[Login](#login)|UC 07.02.01| US 03.01.01|
 |[ViewProfile](#viewprofile)|UC 07.03.01||
 |[EditProfile](#editprofile)|UC 07.04.01||
+|**Wow Factor: Leaderboards**|||
+|[ViewLeaderboard](#viewLeaderbo)|UC 08.01.01| US XX.XX.XX|
+|[Login](#login)|UC 08.02.01|US XX.XX.XX|
+|[ViewProfile](#viewprofile)|UC 08.02.01|US XX.XX.XX|
+|[EditProfile](#editprofile)|UC 08.02.01|US XX.XX.XX|
+
 
 # AddNewHabitType
 
