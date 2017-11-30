@@ -34,7 +34,7 @@
 |**Wow Factor: Leaderboards**|||
 |[ViewLeaderboard](#viewLeaderboard)|UC 08.01.01| US XX.XX.XX|
 |[SearchLeaderboard](#searchLeaderboard)|UC 08.02.01|US XX.XX.XX|
-|[UpdateLeaderboard](#updateLeaderboard)|UC 08.03.01|US XX.XX.XX|
+|[FilterLeaderboard](#filterLeaderboard)|UC 08.03.01|US XX.XX.XX|
 
 # AddNewHabitType
 
@@ -469,6 +469,78 @@
 | Exceptions | <ul><li> User provides a comment longer than 20 characters or provides an image larger than 65,536 bytes</li></ul> |
 | Qualities |  |
 | Constraints |<ul><li>Image size must be 65,536 bytes or less </li><li>Optional comment max of 20 characters</li></ul> |
+| Includes | |
+| Excludes | |
+| Notes | |
+| Open Issues | |
+
+#viewLeaderboard
+
+| Use Case Name | viewLeaderboard|
+| --- | --- |
+| Participating Actors | User |
+| Goal | Check the leaderboard|
+| Trigger | Select leaderboard in sidebar |
+| Preconditions | Viewing sidebar|
+| Postconditions | Viewing Leaderboard |
+| Basic Flow | <ol><li>User select leaderboard on sidebar </li><li>System displays leaderboard</li><li> User can scroll through the leaderboard, viewing the rankings</li><li></li><li>User profile is updated</li></ol>  |
+| Exceptions | <ul><li> Possibly if user is offline, leaderboard data may be unavailable</li></ul> |
+| Qualities |  |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes | |
+| Open Issues | |
+
+#viewLeaderboard
+
+| Use Case Name | viewLeaderboard|
+| --- | --- |
+| Participating Actors | User |
+| Goal | Check the leaderboard|
+| Trigger | Select leaderboard in sidebar |
+| Preconditions | Viewing sidebar|
+| Postconditions | Viewing Leaderboard |
+| Basic Flow | <ol><li>User select leaderboard on sidebar </li><li>System displays leaderboard</li><li> User can scroll through the leaderboard, viewing the rankings</li><li></li><li>User profile is updated</li></ol>  |
+| Exceptions | <ul><li> Possibly if user is offline, leaderboard data may be unavailable</li></ul> |
+| Qualities |  |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes | |
+| Open Issues | |
+
+#searchLeaderboard
+
+| Use Case Name | searchLeaderboard|
+| --- | --- |
+| Participating Actors | User |
+| Goal | Search the leaderboard|
+| Trigger | Select leaderboard in sidebar |
+| Preconditions | Viewing Leaderboard |
+| Postconditions | Viewing search results  in Leaderboard |
+| Basic Flow | <ol><li>User select search button</li><li>System displays edit text to enter search terms</li><li> System accepts search terms when user hits enter</li><li></li><li>Leaderboard is updated with search results</li></ol>  |
+| Exceptions |  |
+| Qualities |  |
+| Constraints | |
+| Includes | |
+| Excludes | |
+| Notes | |
+| Open Issues | |
+
+#filterLeaderboard
+
+| Use Case Name | searchLeaderboard|
+| --- | --- |
+| Participating Actors | User |
+| Goal | Filter the leaderboard|
+| Trigger | Select filter button |
+| Preconditions | Viewing Leaderboard |
+| Postconditions | Viewing filtered results  in Leaderboard |
+| Basic Flow | <ol><li>User select filter button</li><li>Filter options, including "Time window" and "Followed users"</li><li> System accepts filter options when user hits enter</li><li></li><li>Leaderboard is updated with filtered results</li></ol>  |
+| Exceptions |  |
+| Qualities |  |
+| Constraints | |
 | Includes | |
 | Excludes | |
 | Notes | |
