@@ -1,4 +1,5 @@
 + [Home](https://github.com/CMPUT301F17T01/Bronzify/wiki)
++ [Wow Factor](https://github.com/CMPUT301F17T01/Bronzify/wiki/Wow-Factor)
 + [Release Plan](https://github.com/CMPUT301F17T01/Bronzify/wiki/Release-Plan)
 + [Requirements Specification](https://github.com/CMPUT301F17T01/Bronzify/wiki/Requirements-Specification)
 + [User Interface](https://github.com/CMPUT301F17T01/Bronzify/wiki/User-Interface)
