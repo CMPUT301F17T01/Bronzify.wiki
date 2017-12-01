@@ -5,4 +5,5 @@
 + [User Interface](https://github.com/CMPUT301F17T01/Bronzify/wiki/User-Interface)
 + [UML Diagrams](https://github.com/CMPUT301F17T01/Bronzify/wiki/UML-Diagrams)
 + [Glossary](https://github.com/CMPUT301F17T01/Bronzify/wiki/Glossary-and-References)
++ [Reuse Statement](https://github.com/CMPUT301F17T01/Bronzify/wiki/Reuse-statement)
 + [About The Team](https://github.com/CMPUT301F17T01/Bronzify/wiki/About-the-Team)
