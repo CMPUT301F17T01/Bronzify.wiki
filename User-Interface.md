@@ -12,3 +12,5 @@
 ![Map](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/doc/UI/Storyboards/MapStorybardDetailed.png)
 ## Follow New User
 ![Follow](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/doc/UI/Storyboards/FollowStoryboardDetailed.png)
+## Wow Factor: Leaderboard
+![Leaderboard](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/doc/UI/Storyboards/LeaderboardStoryboardDetailed.png)
