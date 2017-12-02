@@ -1,5 +1,6 @@
 # Mockup
 ![General Storyboard](https://raw.githubusercontent.com/CMPUT301F17T01/Bronzify/master/doc/UI/UI_Mockup.png)
+###### *Missing leaderboard, lost original mockup*
 
 # Storyboard
 ## Habit and Habit Events
