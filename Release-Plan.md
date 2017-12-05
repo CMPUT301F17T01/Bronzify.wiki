@@ -44,31 +44,31 @@ Note: All completion dates are approximates and should be used as guidelines.
 
 ### Complete by: Week of Nov. 24 - Nov. 27
 * FilteringHabitHistory (UC 03.02.01)
-    * Assigned To: TBD
+    * Assigned To: Owen
 * AttachMap (UC 05.01.01)
-    * Assigned To: TBD
+    * Assigned To: Jacob
 * MapView (UC 05.02.01)
-    * Assigned To: TBD
+    * Assigned To: Jacob/Kevin
 * MapViewFilter (UC 05.02.02)
-    * Assigned To: TBD
+    * Assigned To: Kevin
 
 ### Complete by: Week of Nov. 28 - Nov. 30
 * FollowNewUserRequest (UC 04.01.01)
-    * Assigned To: TBD
+    * Assigned To: Owen
 * RespondToFollowRequest (UC 04.02.01)
-    * Assigned To: TBD
+    * Assigned To: Kevin
 * ViewFeedHabits (UC 04.03.01)
-    * Assigned To: TBD
+    * Assigned To: Owen
 * OfflineUpdate (UC 06.01.01)
-    * Assigned To: TBD
+    * Assigned To: Kevin
 
 ### Wow Factors:
 
 ### Complete by: Week of Nov. 30 - Dec. 3
 * ViewProfile (UC 07.01.01)
-    * Assigned To: TBD
+    * Assigned To: Ken/Owen
 * EditProfile (UC 07.02.01)
-    * Assigned To: TBD
+    * Assigned To: Ken
 * Additional WOW factors
 
 ### Polish: Dec. 3 - Dec. 4
