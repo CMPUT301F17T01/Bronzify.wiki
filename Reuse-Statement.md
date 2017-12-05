@@ -9,7 +9,8 @@ Copyright 2013 www.searchly.com
 Licensed under the Apache License, Version 2.0 (the "License"); you may not use this work except in compliance with the License. You may obtain a copy of the License in the LICENSE file, or at:
 
 http://www.apache.org/licenses/LICENSE-2.0s
-
+<hr>
+Espresso
 Espresso is used to conduct instrumented tests.
 
 Copyright (c) 2012 Igor Wiedler
