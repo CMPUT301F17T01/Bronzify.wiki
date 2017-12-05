@@ -1,5 +1,6 @@
 # 3rd Party Code
 
+<h3>JEST</h3>
 JEST is used to integrate our application with ElasticSearch.
 JEST
 
