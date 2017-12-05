@@ -63,6 +63,10 @@ Note: All completion dates are approximates and should be used as guidelines.
     * Assigned To: Kevin
 
 ### Wow Factors:
+* Customizable Profile Page
+    * Assigned To: Ken/Noah/Jacob
+* Leaderboards
+    * Assigned To: Owen/Kevin 
 
 ### Complete by: Week of Nov. 30 - Dec. 3
 * ViewProfile (UC 07.01.01)
